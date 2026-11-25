@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Branch 189 – SuperNOVA Skid Maintenance &amp; Winterization Checklist</title>
+<title>Branch 189 – SuperNOVA Cold-Weather Checklist</title>
 <style>
 :root{--b:#14532d;--a:#2563eb;--w:#b45309;--x:#991b1b;--bg:#f3f4f6}
 *{box-sizing:border-box}
@@ -55,7 +55,7 @@ table.st tr:first-child{background:#f3f4f6}
 </head>
 <body>
 <header>
-  <h1>Branch 189 (OK) – PPS SuperNOVA Skid Maintenance &amp; Winterization</h1>
+  <h1>Branch 189 (OK) – PPS SuperNOVA Cold-Weather Checklist</h1>
   <small>2 stations (Bixby 1 / East &amp; Bixby 2 / West) · above-ground skid only · submersible pumps · Amiad Mini-Sigma filter</small>
   <div class="bar"><div id="bar"></div></div>
   <small id="pct">0% complete</small>
@@ -64,11 +64,11 @@ table.st tr:first-child{background:#f3f4f6}
   <div class="card" id="job"></div>
   <div class="card">
     <div class="info">
-      <b>Purpose:</b> Routine maintenance and winterization of the <b>above-ground equipment on the PPS SuperNOVA skids</b> at the East and West stations: skid piping and manual valves, the Amiad Mini-Sigma self-cleaning filter (body, piston/cylinder, command tubes and controller), pressure instruments (transducer, pressure switch, manifold), the CW valve and its solenoid/screen feed lines, the pressure relief valve tubing, and the skid enclosure. Confirm components and their locations at each station.
+      <b>Purpose:</b> Cold-weather preparation and winterization of the <b>above-ground equipment on the PPS SuperNOVA skids</b> at the East and West stations, using applicable QF-16.7 steps. Mini-Sigma-specific drainage supplements that form because its SAF/TAF instructions do not apply here.
       <div class="na"><b>IMPORTANT – how Branch 189 differs from generic PPS material:</b> The Branch 189 pumps are <b>submersible</b>. There is <b>no pump volute and no motor inside the SuperNOVA skid</b>. Ignore any brochure, manual, or form step that refers to a skid-mounted pump/motor (centrifugal drain plugs, packing/grease, motor oil, motor air screens, etc.). Both skids <b>do</b> have a Mini-Sigma filter.</div>
       <div class="warn"><b>Safety:</b> Do not unscrew bolts, remove protection covers, or open any filter service port until the filter is isolated and residual pressure has been released (Mini-Sigma IOM p.&nbsp;22–23). Opening the electrical panel and any electrical work should only be done by qualified/authorized personnel following site lockout procedures.</div>
-      <div class="added"><b>Added notes (not on original sheets – verify):</b> Blue <span class="tag">ADDED</span> items are suggestions, not part of the PPS / Amiad procedures. Each step lists its source document. Bid-set specifics from PPS are not yet loaded – confirm valve names/locations on site and add notes where the skid differs.</div>
-      <div class="warn"><b>Before use:</b> Have PPS or an authorized technician verify this checklist against each installed station and the SuperNOVA manual. The manual calls for certified technicians for maintenance, power lockout and pressure relief; hazardous voltage may remain with the disconnect off. A cold snap may require a different response from seasonal shutdown—confirm the site procedure rather than assuming these steps apply.</div>
+      <div class="added"><b>Sources:</b> Blue <span class="tag">ADDED</span> items are recording or verification aids, not original PPS / Amiad steps. The authorized site technician has confirmed servicing both units. Quotes are not as-built records; retain separate East and West checks and record any field differences.</div>
+      <div class="warn"><b>Authorized work:</b> Maintenance, disassembly and electrical work require appropriately authorized personnel. Follow site lockout and pressure-relief procedures; hazardous voltage may remain with the disconnect off. Complete the pressure-dependent Mini-Sigma flush before shutdown. This form records the same PPS station winterization steps for seasonal shutdown, cold-snap preparation and re-draining after use—not a shortened cold-snap procedure.</div>
     </div>
   </div>
   <div class="card"><h2>Station Equipment (from panel nameplates)</h2><div class="info">
@@ -84,12 +84,18 @@ table.st tr:first-child{background:#f3f4f6}
     </table>
     <p class="src">Source: <a href="East%20Station.jpeg" target="_blank">East Station.jpeg</a>, <a href="West%20Station.jpeg" target="_blank">West Station.jpeg</a>. PPS bid sets to be added.</p>
   </div></div>
+  <div class="card"><h2>Bixby, OK · 74008 — Cold-Weather Planning</h2><div class="info">
+    <p>Check the <a href="https://forecast.weather.gov/zipcity.php?inputstring=74008" target="_blank" rel="noopener noreferrer">current NWS Bixby forecast</a> and <a href="https://www.weather.gov/tsa/" target="_blank" rel="noopener noreferrer">NWS Tulsa alerts</a> before each run. Record the forecast low, forecast check time and expected freezing period below. Weather is not fetched automatically.</p>
+    <p>Regional context only: <a href="https://www.weather.gov/tsa/climo_tulrecfreeze" target="_blank" rel="noopener noreferrer">NWS Tulsa freeze history</a> lists average first/last 32°F freezes as November 3 / March 29 and 28°F freezes as November 14 / March 17. These are Tulsa observations, not Bixby-specific dates or safe operating deadlines.</p>
+    <div class="added"><b>Planning reminder (ADDED):</b> A forecast of 32°F or below prompts a protection review with the authorized technician. Arrange station winterization before freezing conditions arrive. After any return to service, reassess the forecast and complete a fresh re-drain run before the next freeze. No pump-house heater, irrigation mainline or valve-box tasks are included.</div>
+  </div></div>
   <div class="card"><h2>Out of Scope / N/A at Branch 189</h2><div class="info">
     <div class="na">Mark these N/A on the PPS paper forms – they do not apply to the above-ground SuperNOVA skid at this site:
       <ul style="margin:6px 0 0;padding-left:18px">
         <li>Centrifugals – remove lower drain plug (no volute on skid)</li>
         <li>Check oil level in motor, clean motor air screens, packing &amp; grease (no motor on skid)</li>
         <li>Drain pump columns / sumps / wet well / intake screens (submersible well side – not skid)</li>
+        <li>Check sumps for sediment accumulation (QF-16.7; below-ground work is excluded)</li>
         <li>Amiad SAF and Amiad TAF steps (site uses a Mini-Sigma – use Section 3 instead)</li>
         <li>VFD, PLC, breakers, fuses, overloads, rotation, amp draw (qualified electrical / PPS technician only)</li>
       </ul></div>
@@ -99,7 +105,8 @@ table.st tr:first-child{background:#f3f4f6}
     <button class="b" id="expand">Expand all</button>
     <button class="b g" id="collapse">Collapse all</button>
     <button class="b g" id="print">Print / Save PDF</button>
-    <button class="b g" id="reset">Reset checklist</button>
+    <button class="b" id="export">Export run report</button>
+    <button class="b g" id="reset">New run / Reset</button>
   </div>
   <div id="sections"></div>
   <div class="card"><div class="info"><b>Return trip &amp; sign-off:</b>
@@ -124,13 +131,13 @@ const STATIONS=["East","West"];
 const S=[
 {id:"pre",title:"0. Pre-Check",items:[
  {t:"ADDED: Check forecast and confirm with supervisor that the skids are to be winterized (or which station is being worked)."},
- {t:"Observe current system status (pressure, alarms, filter status) and record in notes before shutdown.",st:1,s:"QF-16.6"},
+ {t:"ADDED: Observe current system status (pressure, alarms, filter status) and record in notes before shutdown.",st:1},
  {t:"ADDED: Gather tools above; confirm the Sigma multi-tool is on hand for each station."}]},
 {id:"flush",title:"1. Mini-Sigma Final Flush (system still powered)",desc:"The Mini-Sigma needs water pressure to flush. Do this BEFORE isolating the skid.",items:[
  {t:"Check that the filter OUTLET isolating valve is closed, then perform two manual flushes so the screen is clean for the shutoff period.",st:1,s:"Mini-Sigma IOM p.21, step 1"},
  {t:"During the flush, check the exhaust (flush) valve opens and closes normally and look for leaks on the filter housing and valves.",st:1,s:"Mini-Sigma IOM p.21 – general inspection"}]},
 {id:"iso",title:"2. Shut Down, Isolate & Relieve Pressure",items:[
- {t:"ADDED: Stop the station per supervisor / PPS panel instructions so the submersible pumps cannot start during winterization.",st:1},
+ {t:"ADDED: Have authorized personnel stop the station and follow site power lockout procedures so the submersible pumps cannot start during winterization.",st:1},
  {t:"Close the filter isolation valves (inlet and outlet).",st:1,s:"Mini-Sigma IOM p.21, step 2"},
  {t:"Initiate one more manual flush to release pressure inside the filter.",st:1,s:"Mini-Sigma IOM p.21, step 3"},
  {t:"Close the pump station isolation valve and relieve pressure on the skid.",st:1,s:"QF-16.7"}]},
@@ -147,11 +154,11 @@ const S=[
  {t:"Remove pressure switch, blow water out, and leave switch in the electrical panel.",st:1,s:"QF-16.7"},
  {t:"Remove plug from manifold and leave it in the electrical panel.",st:1,s:"QF-16.7"},
  {t:"Unscrew solenoid from the CW valve.",st:1,s:"QF-16.7"},
- {t:"Examine and test the self-cleaning CW screen feed valves and lines (drain them).",st:1,s:"QF-16.7"},
+ {t:"Examine and test the self-cleaning CW screen feed valves and lines.",st:1,s:"QF-16.7"},
  {t:"Remove the lowest ends of the tubes on the pressure relief valve.",st:1,s:"QF-16.7"}]},
 {id:"valves",title:"5. Skid Valves, Filters & Enclosure",items:[
  {t:"Set pump discharge valves on the skid to the HALF-OPEN position.",st:1,s:"QF-16.7"},
- {t:"Inspect and clean component filters (y-strainers, valve finger filters, CW solenoid filter).",st:1,s:"QF-16.7 / QF-16.6"},
+ {t:"Inspect and clean component filters.",st:1,s:"QF-16.7"},
  {t:"Inspect and clean enclosures (interior and exterior).",st:1,s:"QF-16.7"},
  {t:"Visually inspect the skid for any trapped water (low points, gauges, tubing).",st:1,s:"QF-16.7"}]},
 {id:"final",title:"6. Tag Out & Final Verification",items:[
@@ -159,27 +166,13 @@ const S=[
  {t:"ADDED: Transducer, pressure switch and manifold plug stored in the panel; CW solenoid and Mini-Sigma ADI-P tubes disconnected and labeled.",st:1},
  {t:"ADDED: Isolation valves closed; discharge valves half-open; filter drained and clamp tight; enclosure closed/latched.",st:1},
  {t:"ADDED: Record date and forecast low in Job Info and note any return-trip items below."}]},
-{id:"mid",title:"7. Routine / Mid-Season Skid Check – ADDED",desc:"Above-ground skid items taken from QF-16.6. Not counted in winterization progress. Electrical, VFD and PLC items stay with a qualified/PPS technician.",items:[
- {t:"Observe current system status and record in notes.",st:1,s:"QF-16.6"},
- {t:"Mini-Sigma general inspection: initiate a self-flush cycle, check the exhaust valve opens/closes normally, check housing and valves for leaks.",st:1,s:"Mini-Sigma IOM p.21"},
- {t:"Inspect and clean component filters (y-strainers, valve finger filters, etc.).",st:1,s:"QF-16.6"},
- {t:"Inspect CW solenoid filter and the finger filter on the CW valve.",st:1,s:"QF-16.6"},
- {t:"Inspect pressure gauges; report any that need replacement.",st:1,s:"QF-16.6"},
- {t:"Clean and check manual valves operate (return to operating positions).",st:1,s:"QF-16.6"},
- {t:"Inspect and test filter flush discharge.",st:1,s:"QF-16.6"},
- {t:"Inspect and clean enclosure interior/exterior; painting and cleaning as needed.",st:1,s:"QF-16.6"},
- {t:"Check skid for leaks and report.",st:1,s:"QF-16.5 skid checks"}]},
-{id:"spring",title:"8. Return to Service (Spring Start-Up) – ADDED",desc:"Reverse of winterization. Not counted in winterization progress. Confirm with supervisor / PPS before start-up.",items:[
- {t:"Check that all drain valves and ports on the skid are closed.",st:1,s:"QF-16.5 skid pre-power checks"},
- {t:"Reinstall pressure transducer, pressure switch, manifold plug, CW valve solenoid and relief-valve tubes.",st:1},
- {t:"Reconnect Mini-Sigma piston supply tubes and ADI-P controller tubes per the labels; confirm green nut and clamp are tight.",st:1,s:"Mini-Sigma IOM p.21"},
- {t:"Return skid manual valves to operating positions.",st:1,s:"QF-16.5"},
- {t:"Mini-Sigma: open inlet valve slowly with outlet closed, then open outlet slowly; check for leaks; perform a manual flush two times.",st:1,s:"Mini-Sigma IOM p.20 – initial operation"},
- {t:"Remove “WINTERIZED – DO NOT OPERATE” label once station is returned to service.",st:1},
- {t:"Inspect skid for leaks and correct/report.",st:1,s:"QF-16.5"}]}
+{id:"record",title:"7. Run Record & Next Freeze Review – ADDED",items:[
+ {t:"ADDED: Record unresolved issues and whether a return trip is required; complete sign-off."},
+ {t:"ADDED: Export this run or print/save it as PDF before starting a new run."},
+ {t:"ADDED: If either station is later returned to service, have the authorized technician follow PPS start-up instructions, then start a fresh re-drain run when cold-weather protection is needed."}]}
 ];
-const EXTRA=["mid","spring"];
-const KEY="b189_skid_v1";
+const EXTRA=["record"];
+const KEY="b189_cold_v2";
 let st=JSON.parse(localStorage.getItem(KEY)||"{}");
 const save=()=>localStorage.setItem(KEY,JSON.stringify(st));
 const $=s=>document.querySelector(s);
@@ -190,9 +183,11 @@ $("#job").innerHTML=`<h2>Job Info</h2><div class="grid">
 <label class="f">Technician / crew<input data-k="crew"></label>
 <label class="f">Site contact<input data-k="contact"></label>
 <label class="f">Forecast low (°F)<input type="number" data-k="low"></label>
-<label class="f">Reason<select data-k="reason"><option></option><option>Winterize – season end</option><option>Mid-season check</option><option>Spring return to service</option><option>Cold snap</option></select></label>
+<label class="f">Forecast checked (local time)<input type="datetime-local" data-k="forecastChecked"></label>
+<label class="f">Expected freezing period<input data-k="freezePeriod"></label>
+<label class="f">Reason<select data-k="reason"><option></option><option>Winterize – season end</option><option>Cold snap</option><option>Re-drain after use</option></select></label>
 <label class="f">Stations worked<select data-k="stations"><option></option><option>East &amp; West</option><option>East only</option><option>West only</option></select></label></div>`;
-document.querySelectorAll("[data-k]").forEach(e=>{e.value=st["f_"+e.dataset.k]||"";e.oninput=()=>{st["f_"+e.dataset.k]=e.value;save()}});
+document.querySelectorAll("[data-k]").forEach(e=>{e.value=st["f_"+e.dataset.k]||"";e.oninput=()=>{st["f_"+e.dataset.k]=e.value;save();refresh()}});
 $("#toolList").innerHTML=TOOLS.map((t,i)=>`<li><input type="checkbox" data-id="tool${i}"><span>${esc(t)}</span></li>`).join("");
 
 const root=$("#sections");
@@ -213,12 +208,18 @@ S.forEach(s=>{
 });
 
 function refresh(){
- document.querySelectorAll("input[data-id]").forEach(e=>e.checked=!!st[e.dataset.id]);
+ const active=st.f_stations==="East only"?["East"]:st.f_stations==="West only"?["West"]:STATIONS;
+ document.querySelectorAll("input[data-id]").forEach(e=>{
+  e.checked=!!st[e.dataset.id];
+  const excluded=e.dataset.parent&&!active.some(w=>e.dataset.id.endsWith("_"+w));
+  e.disabled=!!excluded;
+  if(e.dataset.parent)e.closest("label").hidden=!!excluded;
+ });
  document.querySelectorAll("textarea[data-note]").forEach(e=>{e.value=st["n_"+e.dataset.note]||"";if(e.value)e.closest(".step").classList.add("shownote")});
  let done=0,total=0;
  S.forEach(s=>{let d=0,n=0;
   s.items.forEach((it,i)=>{const id=`${s.id}_${i}`;
-   const subs=[...document.querySelectorAll(`[data-parent="${id}"]`)];
+   const subs=[...document.querySelectorAll(`[data-parent="${id}"]`)].filter(e=>!e.disabled);
    const ok=subs.length?subs.every(e=>st[e.dataset.id]):!!st[id];
    if(subs.length){n+=subs.length;d+=subs.filter(e=>st[e.dataset.id]).length}else{n++;d+=ok?1:0}
    document.querySelector(`[data-step="${id}"]`).classList.toggle("done",ok);
@@ -227,7 +228,7 @@ function refresh(){
   $("#ct_"+s.id).textContent=`${d}/${n}`;
  });
  const tc=TOOLS.filter((_,i)=>st["tool"+i]).length;$("#toolsCt").textContent=`${tc}/${TOOLS.length}`;
- const p=total?Math.round(done/total*100):0;$("#bar").style.width=p+"%";$("#pct").textContent=`${p}% of winterization (Sections 0–6) complete`;
+ const p=total?Math.round(done/total*100):0;$("#bar").style.width=p+"%";$("#pct").textContent=`${p}% of ${st.f_reason||"cold-weather preparation"} (Sections 0–6) complete · ${st.f_stations||"East & West (select stations in Job Info)"}`;
 }
 document.addEventListener("change",e=>{
  const id=e.target.dataset.id;if(!id)return;
@@ -240,7 +241,27 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-nb]");if(b
 $("#expand").onclick=()=>document.querySelectorAll("#sections .card").forEach(c=>c.classList.remove("collapsed"));
 $("#collapse").onclick=()=>document.querySelectorAll("#sections .card").forEach(c=>c.classList.add("collapsed"));
 $("#print").onclick=()=>print();
-$("#reset").onclick=()=>{if(confirm("Clear all checks, notes and job info?")){st={};save();location.reload()}};
+$("#export").onclick=()=>{
+ const report=document.documentElement.cloneNode(true);
+ report.querySelectorAll("script,.btns,.nb").forEach(e=>e.remove());
+ report.querySelectorAll(".collapsed").forEach(e=>e.classList.remove("collapsed"));
+ report.querySelectorAll("input,select,textarea").forEach(e=>{
+  const live=e.dataset.k?document.querySelector(`[data-k="${e.dataset.k}"]`):e.dataset.id?document.querySelector(`[data-id="${e.dataset.id}"]`):document.querySelector(`[data-note="${e.dataset.note}"]`);
+  const text=document.createElement("span");
+  text.style.whiteSpace="pre-wrap";
+  text.textContent=e.type==="checkbox"?(live.checked?"☑":"☐"):(live.value||"—");
+  e.replaceWith(text);
+ });
+ report.querySelectorAll("a[href]").forEach(a=>a.href=new URL(a.getAttribute("href"),location.href).href);
+ const stamp=document.createElement("p");
+ stamp.textContent="Run report exported "+new Date().toLocaleString()+". Unchecked items are incomplete; this report does not certify completion.";
+ report.querySelector("main").prepend(stamp);
+ const url=URL.createObjectURL(new Blob(["<!DOCTYPE html>\n"+report.outerHTML],{type:"text/html;charset=utf-8"}));
+ const a=document.createElement("a");a.href=url;
+ a.download="Branch-189-"+new Date().toISOString().replace(/[:.]/g,"-")+".html";
+ a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+};
+$("#reset").onclick=()=>{if(confirm("Export or print this run first. Start a new run and clear current checks, notes and job info?")){st={};save();location.reload()}};
 refresh();
 </script>
 </body>
