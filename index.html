@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Branch 189 – Ariel Skid Maintenance &amp; Winterization Checklist</title>
+<style>
+:root{--b:#14532d;--a:#2563eb;--w:#b45309;--x:#991b1b;--bg:#f3f4f6}
+*{box-sizing:border-box}
+body{font-family:system-ui,Segoe UI,Arial,sans-serif;margin:0;background:var(--bg);color:#111}
+header{background:var(--b);color:#fff;padding:14px 16px;position:sticky;top:0;z-index:5}
+header h1{margin:0;font-size:1.2rem}
+header small{opacity:.85}
+.bar{height:12px;background:#ffffff40;border-radius:6px;margin-top:8px;overflow:hidden}
+.bar div{height:100%;background:#86efac;width:0;transition:width .3s}
+main{max-width:900px;margin:0 auto;padding:12px}
+.card{background:#fff;border-radius:10px;margin:12px 0;box-shadow:0 1px 3px #0003;overflow:hidden}
+.card>h2{margin:0;padding:10px 14px;background:#e5e7eb;font-size:1.05rem;display:flex;justify-content:space-between;cursor:pointer}
+.card>h2 span{font-weight:400;font-size:.85rem;color:#444}
+.body{padding:6px 14px 12px}
+.info{padding:12px 14px;font-size:.92rem;line-height:1.4}
+.warn{background:#fef3c7;border-left:4px solid var(--w);padding:8px 10px;margin:8px 0;font-size:.9rem}
+.added{background:#dbeafe;border-left:4px solid var(--a);padding:8px 10px;margin:8px 0;font-size:.9rem}
+.na{background:#fee2e2;border-left:4px solid var(--x);padding:8px 10px;margin:8px 0;font-size:.9rem}
+.step{display:flex;gap:10px;padding:9px 0;border-bottom:1px solid #eee;align-items:flex-start}
+.step:last-child{border:0}
+.step input[type=checkbox]{width:24px;height:24px;flex:none;margin-top:2px}
+.step.done .t{color:#777}
+.step.done .tx{text-decoration:line-through}
+.t{flex:1;line-height:1.35}
+.tag{display:inline-block;font-size:.7rem;background:var(--a);color:#fff;border-radius:4px;padding:1px 5px;margin-right:4px;vertical-align:middle}
+.meta{font-size:.75rem;color:#666;margin-top:3px}
+.src{font-size:.72rem;color:#555;margin-top:2px;font-style:italic}
+.step textarea{width:100%;margin-top:5px;font:inherit;font-size:.85rem;border:1px solid #ccc;border-radius:5px;padding:4px;display:none}
+.step.shownote textarea{display:block}
+.nb{background:none;border:0;cursor:pointer;font-size:1.1rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:8px;padding:12px 14px}
+label.f{font-size:.8rem;color:#444;display:block}
+.f input,.f select{width:100%;padding:6px;font:inherit;border:1px solid #bbb;border-radius:5px}
+ul.tools{list-style:none;margin:0;padding:6px 14px 12px}
+ul.tools li{padding:5px 0;display:flex;gap:10px;align-items:center}
+ul.tools input{width:22px;height:22px}
+.zones{display:flex;flex-wrap:wrap;gap:6px;padding:4px 0 8px}
+.zones label{background:#e0f2fe;border-radius:6px;padding:4px 10px;font-weight:600;cursor:pointer}
+.zones input{margin-right:5px}
+.btns{display:flex;gap:8px;flex-wrap:wrap;padding:8px 0}
+button.b{padding:9px 14px;border:0;border-radius:6px;background:var(--b);color:#fff;font-size:.9rem;cursor:pointer}
+button.b.g{background:#6b7280}
+table.st{width:100%;border-collapse:collapse;font-size:.86rem}
+table.st th,table.st td{text-align:left;padding:4px 6px;border-bottom:1px solid #eee;vertical-align:top}
+table.st tr:first-child{background:#f3f4f6}
+.collapsed .body{display:none}
+@media print{header{position:static}.btns,.nb{display:none}.collapsed .body{display:block}.step textarea{display:block;border:0}body{background:#fff}.card{box-shadow:none;border:1px solid #ccc;break-inside:avoid}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Branch 189 (OK) – PPS Ariel Skid Maintenance &amp; Winterization</h1>
+  <small>2 stations (East &amp; West) · above-ground skid only · submersible pumps · Amiad Mini-Sigma filter</small>
+  <div class="bar"><div id="bar"></div></div>
+  <small id="pct">0% complete</small>
+</header>
+<main>
+  <div class="card" id="job"></div>
+  <div class="card">
+    <div class="info">
+      <b>Purpose:</b> Routine maintenance and winterization of the <b>above-ground equipment on the PPS Ariel filtered pump skids</b> at the East and West stations: skid piping and manual valves, the Amiad Mini-Sigma self-cleaning filter (body, piston/cylinder, command tubes and controller), pressure instruments (transducer, pressure switch, manifold), the CW valve and its solenoid/screen feed lines, the pressure relief valve tubing, and the skid enclosure.
+      <div class="na"><b>IMPORTANT – how Branch 189 differs from the PPS brochure:</b> The Branch 189 pumps are <b>submersible</b>. There is <b>no pump volute and no motor inside the Ariel skid</b>. Ignore any brochure, manual, or form step that refers to a skid-mounted pump/motor (centrifugal drain plugs, packing/grease, motor oil, motor air screens, etc.). Both skids <b>do</b> have a Mini-Sigma filter.</div>
+      <div class="warn"><b>Safety:</b> Do not unscrew bolts, remove protection covers, or open any filter service port until the filter is isolated and residual pressure has been released (Mini-Sigma IOM p.&nbsp;22–23). Opening the electrical panel and any electrical work should only be done by qualified/authorized personnel following site lockout procedures.</div>
+      <div class="added"><b>Added notes (not on original sheets – verify):</b> Blue <span class="tag">ADDED</span> items are suggestions, not part of the PPS / Amiad procedures. Each step lists its source document. Bid-set specifics from PPS are not yet loaded – confirm valve names/locations on site and add notes where the skid differs.</div>
+    </div>
+  </div>
+  <div class="card"><h2>Station Equipment (from panel nameplates)</h2><div class="info">
+    <table class="st">
+      <tr><th>Field</th><th>East Station</th><th>West Station</th></tr>
+      <tr><td>Panel model #</td><td colspan="2">PB,CS1-F800E-3-5-7.5-10HP-200-AF-CW-PR-PLC1E-SC (both)</td></tr>
+      <tr><td>Panel serial #</td><td>20240319-18679</td><td>20240228-18555</td></tr>
+      <tr><td>Nameplate date</td><td>4.29.24</td><td>08.04.23</td></tr>
+      <tr><td>Duty</td><td colspan="2">Continuous/Intermittent</td></tr>
+      <tr><td>UL FLA (100%)</td><td colspan="2">37</td></tr>
+      <tr><td>SCCR / Hz / Max amb.</td><td colspan="2">25 kA / 60 Hz / 40&nbsp;°C</td></tr>
+      <tr><td>Volts/phase, max NEC amps</td><td colspan="2">See table on panel</td></tr>
+    </table>
+    <p class="src">Source: <a href="East%20Station.jpeg" target="_blank">East Station.jpeg</a>, <a href="West%20Station.jpeg" target="_blank">West Station.jpeg</a>. PPS bid sets to be added.</p>
+  </div></div>
+  <div class="card"><h2>Out of Scope / N/A at Branch 189</h2><div class="info">
+    <div class="na">Mark these N/A on the PPS paper forms – they do not apply to the above-ground Ariel skid at this site:
+      <ul style="margin:6px 0 0;padding-left:18px">
+        <li>Centrifugals – remove lower drain plug (no volute on skid)</li>
+        <li>Check oil level in motor, clean motor air screens, packing &amp; grease (no motor on skid)</li>
+        <li>Drain pump columns / sumps / wet well / intake screens (submersible well side – not skid)</li>
+        <li>Amiad SAF and Amiad TAF steps (site uses a Mini-Sigma – use Section 3 instead)</li>
+        <li>VFD, PLC, breakers, fuses, overloads, rotation, amp draw (qualified electrical / PPS technician only)</li>
+      </ul></div>
+  </div></div>
+  <div class="card"><h2>Tools / Equipment Required <span id="toolsCt"></span></h2><ul class="tools" id="toolList"></ul></div>
+  <div class="btns">
+    <button class="b" id="expand">Expand all</button>
+    <button class="b g" id="collapse">Collapse all</button>
+    <button class="b g" id="print">Print / Save PDF</button>
+    <button class="b g" id="reset">Reset checklist</button>
+  </div>
+  <div id="sections"></div>
+  <div class="card"><div class="info"><b>Return trip &amp; sign-off:</b>
+    <div class="grid">
+      <label class="f">Return trip immediately required?<select data-k="returnTrip"><option></option><option>No</option><option>Yes</option></select></label>
+      <label class="f">Items needed on return<input data-k="returnItems"></label>
+      <label class="f">Completed by<input data-k="signBy"></label>
+      <label class="f">Date / time<input type="datetime-local" data-k="signDt"></label>
+      <label class="f">Supervisor review<input data-k="signSup"></label>
+    </div></div></div>
+  <p style="font-size:.75rem;color:#666;text-align:center">Progress saves automatically in this browser. Sources:
+    <a href="QF-16.7%20Winterization%20Checklist%20A.pdf" target="_blank">QF-16.7 Winterization</a> ·
+    <a href="QF-16.6%20Mid%20Season%20Check-up%20Checklist%20A.pdf" target="_blank">QF-16.6 Mid-Season</a> ·
+    <a href="QF-16.5%20Start%20Up%20and%20Commissioning%20B.pdf" target="_blank">QF-16.5 Start-Up</a> ·
+    <a href="Mini-Sigma-IOM.pdf" target="_blank">Mini-Sigma IOM</a> ·
+    <a href="PPS-Ariel-FilteredPump-WEB.pdf" target="_blank">PPS Ariel brochure</a></p>
+</main>
+<script>
+const TOOLS=["Sigma multi-tool (Amiad 760109-000472 – supplied with filter)","Phillips screwdriver","Two 13 mm (1/2 in.) wrenches","Compressed air / blower (to blow water out of transducer and switch)","Tape / marker to label command tubes before disconnecting","“WINTERIZED – DO NOT OPERATE” label and marker","Bucket, rags, brush (cleaning filters/enclosure) – ADDED"];
+const STATIONS=["East","West"];
+const S=[
+{id:"pre",title:"0. Pre-Check",items:[
+ {t:"ADDED: Check forecast and confirm with supervisor that the skids are to be winterized (or which station is being worked)."},
+ {t:"Observe current system status (pressure, alarms, filter status) and record in notes before shutdown.",st:1,s:"QF-16.6"},
+ {t:"ADDED: Gather tools above; confirm the Sigma multi-tool is on hand for each station."}]},
+{id:"flush",title:"1. Mini-Sigma Final Flush (system still powered)",desc:"The Mini-Sigma needs water pressure to flush. Do this BEFORE isolating the skid.",items:[
+ {t:"Check that the filter OUTLET isolating valve is closed, then perform two manual flushes so the screen is clean for the shutoff period.",st:1,s:"Mini-Sigma IOM p.21, step 1"},
+ {t:"During the flush, check the exhaust (flush) valve opens and closes normally and look for leaks on the filter housing and valves.",st:1,s:"Mini-Sigma IOM p.21 – general inspection"}]},
+{id:"iso",title:"2. Shut Down, Isolate & Relieve Pressure",items:[
+ {t:"ADDED: Stop the station per supervisor / PPS panel instructions so the submersible pumps cannot start during winterization.",st:1},
+ {t:"Close the filter isolation valves (inlet and outlet).",st:1,s:"Mini-Sigma IOM p.21, step 2"},
+ {t:"Initiate one more manual flush to release pressure inside the filter.",st:1,s:"Mini-Sigma IOM p.21, step 3"},
+ {t:"Close the pump station isolation valve and relieve pressure on the skid.",st:1,s:"QF-16.7"}]},
+{id:"sigma",title:"3. Drain Mini-Sigma Filter",desc:"Filter, cylinder and command tubes must be drained before frost (Mini-Sigma IOM p.21). Steps 5–8 detail on IOM p.40–42; body clamp on p.24–25.",items:[
+ {t:"If the filter has a 3/4 in. body drain valve (angle models only), open it.",st:1,s:"Mini-Sigma IOM p.21, step 4"},
+ {t:"Disconnect the 2 tubes that supply water to the filter piston.",st:1,s:"Mini-Sigma IOM p.21, step 5"},
+ {t:"Release the green nut that holds the piston in place, using the Sigma multi-tool.",st:1,s:"Mini-Sigma IOM p.21, step 6"},
+ {t:"Pull out the piston and drain water from both the piston and the piston rod.",st:1,s:"Mini-Sigma IOM p.21, step 7"},
+ {t:"Re-assemble the piston, making sure the sealing mechanism is in place inside the cylinder (see IOM or piston label).",st:1,s:"Mini-Sigma IOM p.21, step 8"},
+ {t:"Mark the tubes linked to the ADI-P controller, then disconnect them from the controller for the winter.",st:1,s:"Mini-Sigma IOM p.21, step 9"},
+ {t:"Remove the green clamp near the piston, take off the lid and drain the filter body. Re-assemble and tighten the clamp.",st:1,s:"Mini-Sigma IOM p.21, step 10"}]},
+{id:"inst",title:"4. Drain Skid Instruments, CW Valve & Relief Valve",items:[
+ {t:"Remove pressure transducer, blow water out, and leave transducer in the electrical panel.",st:1,s:"QF-16.7",n:"Opening the panel – qualified/authorized personnel only, per site lockout procedure."},
+ {t:"Remove pressure switch, blow water out, and leave switch in the electrical panel.",st:1,s:"QF-16.7"},
+ {t:"Remove plug from manifold and leave it in the electrical panel.",st:1,s:"QF-16.7"},
+ {t:"Unscrew solenoid from the CW valve.",st:1,s:"QF-16.7"},
+ {t:"Examine and test the self-cleaning CW screen feed valves and lines (drain them).",st:1,s:"QF-16.7"},
+ {t:"Remove the lowest ends of the tubes on the pressure relief valve.",st:1,s:"QF-16.7"}]},
+{id:"valves",title:"5. Skid Valves, Filters & Enclosure",items:[
+ {t:"Set pump discharge valves on the skid to the HALF-OPEN position.",st:1,s:"QF-16.7"},
+ {t:"Inspect and clean component filters (y-strainers, valve finger filters, CW solenoid filter).",st:1,s:"QF-16.7 / QF-16.6"},
+ {t:"Inspect and clean enclosures (interior and exterior).",st:1,s:"QF-16.7"},
+ {t:"Visually inspect the skid for any trapped water (low points, gauges, tubing).",st:1,s:"QF-16.7"}]},
+{id:"final",title:"6. Tag Out & Final Verification",items:[
+ {t:"Leave winterizing label near the disconnect: “WINTERIZED”, today’s date, and “DO NOT OPERATE”.",st:1,s:"QF-16.7"},
+ {t:"ADDED: Transducer, pressure switch and manifold plug stored in the panel; CW solenoid and Mini-Sigma ADI-P tubes disconnected and labeled.",st:1},
+ {t:"ADDED: Isolation valves closed; discharge valves half-open; filter drained and clamp tight; enclosure closed/latched.",st:1},
+ {t:"ADDED: Record date and forecast low in Job Info and note any return-trip items below."}]},
+{id:"mid",title:"7. Routine / Mid-Season Skid Check – ADDED",desc:"Above-ground skid items taken from QF-16.6. Not counted in winterization progress. Electrical, VFD and PLC items stay with a qualified/PPS technician.",items:[
+ {t:"Observe current system status and record in notes.",st:1,s:"QF-16.6"},
+ {t:"Mini-Sigma general inspection: initiate a self-flush cycle, check the exhaust valve opens/closes normally, check housing and valves for leaks.",st:1,s:"Mini-Sigma IOM p.21"},
+ {t:"Inspect and clean component filters (y-strainers, valve finger filters, etc.).",st:1,s:"QF-16.6"},
+ {t:"Inspect CW solenoid filter and the finger filter on the CW valve.",st:1,s:"QF-16.6"},
+ {t:"Inspect pressure gauges; report any that need replacement.",st:1,s:"QF-16.6"},
+ {t:"Clean and check manual valves operate (return to operating positions).",st:1,s:"QF-16.6"},
+ {t:"Inspect and test filter flush discharge.",st:1,s:"QF-16.6"},
+ {t:"Inspect and clean enclosure interior/exterior; painting and cleaning as needed.",st:1,s:"QF-16.6"},
+ {t:"Check skid for leaks and report.",st:1,s:"QF-16.5 skid checks"}]},
+{id:"spring",title:"8. Return to Service (Spring Start-Up) – ADDED",desc:"Reverse of winterization. Not counted in winterization progress. Confirm with supervisor / PPS before start-up.",items:[
+ {t:"Check that all drain valves and ports on the skid are closed.",st:1,s:"QF-16.5 skid pre-power checks"},
+ {t:"Reinstall pressure transducer, pressure switch, manifold plug, CW valve solenoid and relief-valve tubes.",st:1},
+ {t:"Reconnect Mini-Sigma piston supply tubes and ADI-P controller tubes per the labels; confirm green nut and clamp are tight.",st:1,s:"Mini-Sigma IOM p.21"},
+ {t:"Return skid manual valves to operating positions.",st:1,s:"QF-16.5"},
+ {t:"Mini-Sigma: open inlet valve slowly with outlet closed, then open outlet slowly; check for leaks; perform a manual flush two times.",st:1,s:"Mini-Sigma IOM p.20 – initial operation"},
+ {t:"Remove “WINTERIZED – DO NOT OPERATE” label once station is returned to service.",st:1},
+ {t:"Inspect skid for leaks and correct/report.",st:1,s:"QF-16.5"}]}
+];
+const EXTRA=["mid","spring"];
+const KEY="b189_skid_v1";
+let st=JSON.parse(localStorage.getItem(KEY)||"{}");
+const save=()=>localStorage.setItem(KEY,JSON.stringify(st));
+const $=s=>document.querySelector(s);
+const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+$("#job").innerHTML=`<h2>Job Info</h2><div class="grid">
+<label class="f">Date<input type="date" data-k="date"></label>
+<label class="f">Technician / crew<input data-k="crew"></label>
+<label class="f">Site contact<input data-k="contact"></label>
+<label class="f">Forecast low (°F)<input type="number" data-k="low"></label>
+<label class="f">Reason<select data-k="reason"><option></option><option>Winterize – season end</option><option>Mid-season check</option><option>Spring return to service</option><option>Cold snap</option></select></label>
+<label class="f">Stations worked<select data-k="stations"><option></option><option>East &amp; West</option><option>East only</option><option>West only</option></select></label></div>`;
+document.querySelectorAll("[data-k]").forEach(e=>{e.value=st["f_"+e.dataset.k]||"";e.oninput=()=>{st["f_"+e.dataset.k]=e.value;save()}});
+$("#toolList").innerHTML=TOOLS.map((t,i)=>`<li><input type="checkbox" data-id="tool${i}"><span>${esc(t)}</span></li>`).join("");
+
+const root=$("#sections");
+S.forEach(s=>{
+ const c=document.createElement("div");c.className="card";
+ let h=`<h2>${esc(s.title)}<span id="ct_${s.id}"></span></h2><div class="body">${s.desc?`<div class="added">${esc(s.desc)}</div>`:""}`;
+ s.items.forEach((it,i)=>{
+  const id=`${s.id}_${i}`;
+  const extra=it.st?`<div class="zones">`+STATIONS.map(w=>`<label><input type="checkbox" data-id="${id}_${w}" data-parent="${id}">${w}</label>`).join("")+`</div>`:"";
+  const t=esc(it.t).replace(/^ADDED:\s*/,'<span class="tag">ADDED</span>');
+  h+=`<div class="step" data-step="${id}">${extra?`<span style="width:24px;flex:none"></span>`:`<input type="checkbox" data-id="${id}">`}
+  <div class="t"><span class="tx">${t}</span>${it.s?`<div class="src">Source: ${esc(it.s)}</div>`:""}${it.n?`<div class="warn">${esc(it.n)}</div>`:""}${extra}
+  <div class="meta" id="m_${id}"></div><textarea data-note="${id}" placeholder="Notes / issues…"></textarea></div>
+  <button class="nb" data-nb="${id}" title="Add note">📝</button></div>`;
+ });
+ c.innerHTML=h+"</div>";root.appendChild(c);
+ c.querySelector("h2").onclick=()=>c.classList.toggle("collapsed");
+});
+
+function refresh(){
+ document.querySelectorAll("input[data-id]").forEach(e=>e.checked=!!st[e.dataset.id]);
+ document.querySelectorAll("textarea[data-note]").forEach(e=>{e.value=st["n_"+e.dataset.note]||"";if(e.value)e.closest(".step").classList.add("shownote")});
+ let done=0,total=0;
+ S.forEach(s=>{let d=0,n=0;
+  s.items.forEach((it,i)=>{const id=`${s.id}_${i}`;
+   const subs=[...document.querySelectorAll(`[data-parent="${id}"]`)];
+   const ok=subs.length?subs.every(e=>st[e.dataset.id]):!!st[id];
+   if(subs.length){n+=subs.length;d+=subs.filter(e=>st[e.dataset.id]).length}else{n++;d+=ok?1:0}
+   document.querySelector(`[data-step="${id}"]`).classList.toggle("done",ok);
+   const ts=st["ts_"+id];$("#m_"+id).textContent=ts&&ok?"✔ "+ts:"";});
+  if(!EXTRA.includes(s.id)){done+=d;total+=n}
+  $("#ct_"+s.id).textContent=`${d}/${n}`;
+ });
+ const tc=TOOLS.filter((_,i)=>st["tool"+i]).length;$("#toolsCt").textContent=`${tc}/${TOOLS.length}`;
+ const p=total?Math.round(done/total*100):0;$("#bar").style.width=p+"%";$("#pct").textContent=`${p}% of winterization (Sections 0–6) complete`;
+}
+document.addEventListener("change",e=>{
+ const id=e.target.dataset.id;if(!id)return;
+ st[id]=e.target.checked;
+ st["ts_"+(e.target.dataset.parent||id)]=new Date().toLocaleString([],{month:"short",day:"numeric",hour:"2-digit",minute:"2-digit"});
+ save();refresh();
+});
+document.addEventListener("input",e=>{if(e.target.dataset.note){st["n_"+e.target.dataset.note]=e.target.value;save()}});
+document.addEventListener("click",e=>{const b=e.target.closest("[data-nb]");if(b)b.closest(".step").classList.toggle("shownote")});
+$("#expand").onclick=()=>document.querySelectorAll("#sections .card").forEach(c=>c.classList.remove("collapsed"));
+$("#collapse").onclick=()=>document.querySelectorAll("#sections .card").forEach(c=>c.classList.add("collapsed"));
+$("#print").onclick=()=>print();
+$("#reset").onclick=()=>{if(confirm("Clear all checks, notes and job info?")){st={};save();location.reload()}};
+refresh();
+</script>
+</body>
+</html>
