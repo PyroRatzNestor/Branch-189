@@ -9,6 +9,9 @@
 *{box-sizing:border-box}
 body{font-family:system-ui,Segoe UI,Arial,sans-serif;margin:0;background:var(--bg);color:#111}
 header{background:var(--b);color:#fff;padding:14px 16px;position:sticky;top:0;z-index:5}
+.header-row{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.header-row .brand{min-width:0}
+.brand-logo{height:52px;width:auto;max-width:min(310px,40vw);object-fit:contain}
 header h1{margin:0;font-size:1.2rem}
 header small{opacity:.85}
 .bar{height:12px;background:#ffffff40;border-radius:6px;margin-top:8px;overflow:hidden}
@@ -50,13 +53,19 @@ table.st{width:100%;border-collapse:collapse;font-size:.86rem}
 table.st th,table.st td{text-align:left;padding:4px 6px;border-bottom:1px solid #eee;vertical-align:top}
 table.st tr:first-child{background:#f3f4f6}
 .collapsed .body{display:none}
+@media(max-width:600px){.brand-logo{height:38px;max-width:42vw}.header-row{gap:8px}}
 @media print{header{position:static}.btns,.nb{display:none}.collapsed .body{display:block}.step textarea{display:block;border:0}body{background:#fff}.card{box-shadow:none;border:1px solid #ccc;break-inside:avoid}}
 </style>
 </head>
 <body>
 <header>
-  <h1>Branch 189 (OK) – PPS SuperNOVA Cold-Weather Checklist</h1>
-  <small>2 stations (Bixby 1 / East &amp; Bixby 2 / West) · above-ground skid only · submersible pumps · Amiad Mini-Sigma filter</small>
+  <div class="header-row">
+    <div class="brand">
+      <h1>Branch 189 (OK) – PPS SuperNOVA Cold-Weather Checklist</h1>
+      <small>2 stations (Bixby 1 / East &amp; Bixby 2 / West) · above-ground skid only · submersible pumps · Amiad Mini-Sigma filter</small>
+    </div>
+    <img class="brand-logo" src="assets/siteone-logo.png" alt="SiteOne Green Tech">
+  </div>
   <div class="bar"><div id="bar"></div></div>
   <small id="pct">0% complete</small>
 </header>
