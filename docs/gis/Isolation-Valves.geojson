@@ -1,0 +1,26 @@
+{
+"type": "FeatureCollection",
+"name": "Isolation_Valves",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "Valve Size": "", "Confirmed": "", "Notes": "", "Longitude": "-95.92184850701459", "Latitude": "35.98577812324916" }, "geometry": { "type": "Point", "coordinates": [ -95.921848507014587, 35.985778123249162 ] } },
+{ "type": "Feature", "properties": { "Valve Size": "", "Confirmed": "", "Notes": "", "Longitude": "-95.92184962284007", "Latitude": "35.98618898838683" }, "geometry": { "type": "Point", "coordinates": [ -95.921849622840071, 35.986188988386829 ] } },
+{ "type": "Feature", "properties": { "Valve Size": "", "Confirmed": "", "Notes": "", "Longitude": "-95.92182906012704", "Latitude": "35.98620641913574" }, "geometry": { "type": "Point", "coordinates": [ -95.921829060127038, 35.98620641913574 ] } },
+{ "type": "Feature", "properties": { "Valve Size": "", "Confirmed": "", "Notes": "", "Longitude": "-95.92183983107189", "Latitude": "35.98625686264421" }, "geometry": { "type": "Point", "coordinates": [ -95.921839831071892, 35.986256862644211 ] } },
+{ "type": "Feature", "properties": { "Valve Size": "", "Confirmed": "", "Notes": "", "Longitude": "-95.92184929644785", "Latitude": "35.986269803643026" }, "geometry": { "type": "Point", "coordinates": [ -95.921849296447846, 35.986269803643026 ] } },
+{ "type": "Feature", "properties": { "Valve Size": "", "Confirmed": "", "Notes": "", "Longitude": "-95.92184214730088", "Latitude": "35.986542796069386" }, "geometry": { "type": "Point", "coordinates": [ -95.921842147300879, 35.986542796069386 ] } },
+{ "type": "Feature", "properties": { "Valve Size": "", "Confirmed": "", "Notes": "", "Longitude": "-95.92184998071524", "Latitude": "35.98655600112238" }, "geometry": { "type": "Point", "coordinates": [ -95.921849980715237, 35.986556001122381 ] } },
+{ "type": "Feature", "properties": { "Valve Size": "", "Confirmed": "", "Notes": "", "Longitude": "-95.92154573391785", "Latitude": "35.98705287834997" }, "geometry": { "type": "Point", "coordinates": [ -95.921545733917853, 35.987052878349971 ] } },
+{ "type": "Feature", "properties": { "Valve Size": "", "Confirmed": "", "Notes": "", "Longitude": "-95.92156858605448", "Latitude": "35.987050823822884" }, "geometry": { "type": "Point", "coordinates": [ -95.921568586054477, 35.987050823822884 ] } },
+{ "type": "Feature", "properties": { "Valve Size": "", "Confirmed": "", "Notes": "", "Longitude": "-95.92155842954938", "Latitude": "35.98706726003715" }, "geometry": { "type": "Point", "coordinates": [ -95.921558429549378, 35.987067260037151 ] } },
+{ "type": "Feature", "properties": { "Valve Size": "", "Confirmed": "", "Notes": "", "Longitude": "-95.92134577772022", "Latitude": "35.98705287834997" }, "geometry": { "type": "Point", "coordinates": [ -95.921345777720219, 35.987052878349971 ] } },
+{ "type": "Feature", "properties": { "Valve Size": "", "Confirmed": "", "Notes": "", "Longitude": "-95.92077894102115", "Latitude": "35.98704893575258" }, "geometry": { "type": "Point", "coordinates": [ -95.920778941021155, 35.987048935752583 ] } },
+{ "type": "Feature", "properties": { "Valve Size": "", "Confirmed": "", "Notes": "", "Longitude": "-95.92074767632367", "Latitude": "35.98704794368416" }, "geometry": { "type": "Point", "coordinates": [ -95.920747676323671, 35.987047943684161 ] } },
+{ "type": "Feature", "properties": { "Valve Size": "", "Confirmed": "", "Notes": "", "Longitude": "-95.92076300215605", "Latitude": "35.9870593524695" }, "geometry": { "type": "Point", "coordinates": [ -95.92076300215605, 35.987059352469501 ] } },
+{ "type": "Feature", "properties": { "Valve Size": "", "Confirmed": "", "Notes": "", "Longitude": "-95.9205037744061", "Latitude": "35.986517856618306" }, "geometry": { "type": "Point", "coordinates": [ -95.9205037744061, 35.986517856618306 ] } },
+{ "type": "Feature", "properties": { "Valve Size": "", "Confirmed": "", "Notes": "", "Longitude": "-95.9205127227459", "Latitude": "35.98619982279085" }, "geometry": { "type": "Point", "coordinates": [ -95.920512722745897, 35.986199822790851 ] } },
+{ "type": "Feature", "properties": { "Valve Size": "", "Confirmed": "", "Notes": "", "Longitude": "-95.92047211102687", "Latitude": "35.986177543999176" }, "geometry": { "type": "Point", "coordinates": [ -95.920472111026868, 35.986177543999176 ] } },
+{ "type": "Feature", "properties": { "Valve Size": "", "Confirmed": "", "Notes": "", "Longitude": "-95.92048931355157", "Latitude": "35.98575703063395" }, "geometry": { "type": "Point", "coordinates": [ -95.92048931355157, 35.985757030633948 ] } },
+{ "type": "Feature", "properties": { "Valve Size": "", "Confirmed": "", "Notes": "", "Longitude": "-95.92047408920918", "Latitude": "35.98653647211151" }, "geometry": { "type": "Point", "coordinates": [ -95.920474089209179, 35.98653647211151 ] } }
+]
+}
