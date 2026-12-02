@@ -61,8 +61,11 @@ table.st tr:first-child{background:#f3f4f6}
 .a2s{font-size:.8rem;color:#555;font-weight:400}.a2q,.a2res{background:#f8fafc;border:1px solid #e5e7eb;border-radius:8px;padding:10px;margin:6px 0}
 .a2res{border-left:4px solid var(--b)}.a2trail{font-size:.85rem;color:#444;margin:4px 0;padding-left:20px}
 tr.a2bad td,td.a2bad{background:#fee2e2}tr.a2warn td,td.a2warn{background:#fef3c7}.a2badt{color:#991b1b;font-weight:600}
+#tpx h3{font-size:.98rem;margin:14px 0 4px;border-bottom:1px solid #e5e7eb;padding-bottom:3px}
+#tpx .wrap{overflow-x:auto}#tpx ul{margin:4px 0;padding-left:18px}#tpx li{margin:3px 0}
+#tpx.collapsed>h2 span::after{content:" · tap to open"}
 @media(max-width:600px){.brand-logo{height:38px;max-width:42vw}.header-row{gap:8px}}
-@media print{header{position:static}.btns,.nb,#acc2 button,.a2file{display:none}.collapsed .body{display:block}.step textarea{display:block;border:0}body{background:#fff}.card{box-shadow:none;border:1px solid #ccc;break-inside:avoid}}
+@media print{header{position:static}.btns,.nb,#acc2 button,.a2file{display:none}.collapsed .body{display:block}#tpx.collapsed>h2 span::after{content:none}.step textarea{display:block;border:0}body{background:#fff}.card{box-shadow:none;border:1px solid #ccc;break-inside:avoid}}
 </style>
 </head>
 <body>
@@ -81,7 +84,7 @@ tr.a2bad td,td.a2bad{background:#fee2e2}tr.a2warn td,td.a2warn{background:#fef3c
   <div class="card" id="job"></div>
   <div class="card">
     <div class="info">
-      <b>Purpose:</b> Cold-weather preparation and winterization of the <b>above-ground equipment on the PPS SuperNOVA skids</b> at the East and West stations, using applicable QF-16.7 steps. Mini-Sigma-specific drainage supplements that form because its SAF/TAF instructions do not apply here.
+      <b>Purpose:</b> Cold-weather preparation and winterization of the <b>above-ground equipment on the PPS SuperNOVA skids</b> at the East and West stations, using applicable QF-16.7 steps and the SuperNOVA manual winterizing steps (§6.2 / §7). Mini-Sigma-specific drainage supplements that form because its SAF/TAF instructions do not apply here.
       <div class="na"><b>IMPORTANT – how Branch 189 differs from generic PPS material:</b> The Branch 189 pumps are <b>submersible</b>. There is <b>no pump volute and no motor inside the SuperNOVA skid</b>. Ignore any brochure, manual, or form step that refers to a skid-mounted pump/motor (centrifugal drain plugs, packing/grease, motor oil, motor air screens, etc.). Both skids <b>do</b> have a Mini-Sigma filter.</div>
       <div class="warn"><b>Safety:</b> Do not unscrew bolts, remove protection covers, or open any filter service port until the filter is isolated and residual pressure has been released (Mini-Sigma IOM p.&nbsp;22–23). Opening the electrical panel and any electrical work should only be done by qualified/authorized personnel following site lockout procedures.</div>
       <div class="added"><b>Sources:</b> Blue <span class="tag">ADDED</span> items are recording or verification aids, not original PPS / Amiad steps. The authorized site technician has confirmed servicing both units. Quotes are not as-built records; retain separate East and West checks and record any field differences.</div>
@@ -100,6 +103,147 @@ tr.a2bad td,td.a2bad{background:#fee2e2}tr.a2warn td,td.a2warn{background:#fef3c
       <tr><td>Volts/phase, max NEC amps</td><td colspan="2">See table on panel</td></tr>
     </table>
     <p class="src">Source: <a href="docs/East-Station.jpeg" target="_blank">East-Station.jpeg</a>, <a href="docs/West-Station.jpeg" target="_blank">West-Station.jpeg</a>. Design reference (not as-built): <a href="docs/PPS-Quote-22733-Bixby.pdf" target="_blank">PPS quote #22733</a> (submersible turbine, 60 gpm @ 80 psi, 208 V 3-phase) and <a href="docs/Bixby-2-Panel-Schematic.pdf" target="_blank">Bixby #2 panel schematic</a>.</p>
+  </div></div>
+  <div class="card collapsed" id="tpx"><h2>Technician Portal Cross-Check – Pump, Controls &amp; Seasonal Practices <span>reference only</span></h2><div class="body info">
+    <div class="added"><b>Reference only (ADDED, Dec 2026):</b> pump, controller, start-up, maintenance and winterizing material from the <a href="https://pyroratznestor.github.io/Technician-Portal/" target="_blank" rel="noopener noreferrer">Technician Field Portal</a>, cross-checked against the Branch 189 documents. Portal guides are marked “needs review” and have no path-level source citations, so the PPS SuperNOVA manual, the QF forms, the Mini-Sigma IOM and the parameter label inside each panel take precedence. Quote #22733 is a design reference, not an as-built record. Unknown site values are listed under <b>Site Data Still Needed</b>.</div>
+    <div class="warn"><b>Qualified personnel only:</b> controller settings are adjusted only by qualified personnel – call PPS, 208-323-5300 (manual §4.4). Electrical work: authorized electrician only. VFD servicing or troubleshooting: authorized VFD technician only. Never operate or start the equipment with the control panel open (manual §8). Nothing in this card changes a setting. Do not record activation or lockout codes on this page.</div>
+
+    <h3>1. Cross-check results</h3>
+    <div class="wrap"><table class="st">
+      <tr><th>Topic</th><th>Technician Portal</th><th>Branch 189 documents</th><th>Result</th></tr>
+      <tr><td>Winterizing steps</td><td>Checklist “Winterization (freeze protection)”: close the station isolation valve and relieve pressure; transducer/switch out, lines blown out, stored in the panel; drain manifolds, filter housings and low-point tubing; drain pump columns or casings as applicable; check relief, CW and flush circuits for trapped water; clean enclosures and filters; tag WINTERIZED / date / DO NOT OPERATE; document return-trip items.</td><td>QF-16.7 (Sections 2–7 of this checklist); SuperNOVA manual §6.2 and §7.</td><td><b>Consistent.</b> The manual adds: disconnect all power; remove drain plugs (discharge pipe, pump casing, pressure tank); remove and store the flow switch and gauges. Now cited in Section 2 item 1 and added as the last two items of Section 4.</td></tr>
+      <tr><td>Discharge valve winter position</td><td>“Open or half-open valves per OEM guidance to prevent trapped water.”</td><td>QF-16.7: skid discharge valves HALF-OPEN. Manual §6.2 / §7: close the discharge isolation valve (no half-open step).</td><td class="a2warn"><b>Differs – confirm with PPS</b> which 2 in. valve QF-16.7 means and its winter position. Step unchanged; note added to Section 5 item 1.</td></tr>
+      <tr><td>Power isolation</td><td>Panel safety pass: “Treat the panel disconnect as one isolation point only; verify all possible sources are de-energized…”</td><td>Manual §6 / §6.2: voltage may be present with the disconnect off; a remote start relay can bring in external voltage.</td><td><b>Consistent.</b> Section 2 item 1 now cites §6.2.</td></tr>
+      <tr><td>Start-up form</td><td><a href="https://pyroratznestor.github.io/Technician-Portal/dashboard.html?tool=ppscommissioning" target="_blank" rel="noopener noreferrer">PPS Home Station Start-Up &amp; Commissioning</a> – local record built from QF-16.5 Rev B (does not store codes).</td><td><a href="docs/QF-16.5-Start-Up-and-Commissioning-B.pdf" target="_blank">QF-16.5 Rev B 01/22/25</a></td><td><b>Same form.</b> Its points are listed in part 4 below.</td></tr>
+      <tr><td>Pump type</td><td><a href="https://pyroratznestor.github.io/Technician-Portal/dashboard.html?technique=pt_sub" target="_blank" rel="noopener noreferrer">Submersible pump</a> guide: cable and insulation checks, submergence and air entrainment, motor cooling at reduced speed, operating range. The pressure, cavitation and seal/vibration guides assume a pump you can reach.</td><td>Quote p.10: 7.5 HP submersible, 3 in. drop pipe. Manual §1.2 / §2.1 describe a horizontal end-suction centrifugal; §3.4 step 1 and §8 require air to be removed from the pump (“priming”).</td><td class="a2warn"><b>Use the submersible guide.</b> Manual casing-drain, greasing and shaft-rotation steps do not fit (see Out of Scope). Ask PPS how air is removed from the skid after a full drain.</td></tr>
+      <tr><td>VFD communication fault</td><td>The same menu codes appear only in the portal’s ABB ACS550 parameter manual.</td><td>Manual §5.11: power-cycle the VFD, then change the protocol via 1611 PARAMETER VIEW / 9802 COMM PROT SEL → STD MODBUS.</td><td class="a2warn"><b>N/A here.</b> Those are ABB menu codes; these panels use a Mitsubishi FR-F800-E. Call PPS.</td></tr>
+      <tr><td>Drive reference</td><td><a href="https://pyroratznestor.github.io/Technician-Portal/dashboard.html?tool=vfdsetup" target="_blank" rel="noopener noreferrer">Drive setup / PID</a> → “Mitsubishi FR-F800 / -E reference”: PID action (Pr.128), sleep as PID output suspension (Pr.575–577), wake as an encoded deviation (not an absolute pressure), retry (Pr.65/67/68) and interlocks. The portal says to confirm the exact drive, firmware and station-vendor control ownership.</td><td>Quote pp.44–49 and the panel model code: FR-F800-E. Manual §4.4.5: sleep is set on the PPS HMI.</td><td class="a2warn"><b>Partly verifiable.</b> The FR-F800 detailed manual the portal cites is not in the portal repository (only the F800-E Ethernet manual is). Read values from the HMI and parameter label; drive changes by PPS / an authorized VFD technician only.</td></tr>
+      <tr><td>Sleep / wake readings</td><td>Mid-season pass: “Review PLC/VFD parameters and update only with documented reason”; “Capture before/after readings in notes (setpoint, sleep/wake, voltage, amps)”.</td><td>Manual §4.4.5: MAIN → SLEEP MODE; Flow Mode is preferred; with a flow switch the Sleep Flow setting should always be 0; VFD Frequency Mode is typically 32–50 Hz. Quote p.10: ½ in. flow switch. QF-16.6 records VFD Sleep Hz and Wakeup Dev.</td><td><b>Consistent.</b> View and record only (Site Data Still Needed).</td></tr>
+      <tr><td>Suction-leak monitoring</td><td>Troubleshooting mentions suction-leak monitoring, “for example Prime Assure”.</td><td>Not in the manual, quote or schematic.</td><td><b>Probably N/A</b> (submersible; no suction line on the skid) – ask PPS.</td></tr>
+      <tr><td>Decoder idle current</td><td><a href="https://pyroratznestor.github.io/Technician-Portal/dashboard.html?tool=decoderidle" target="_blank" rel="noopener noreferrer">Decoder idle current</a>: Hunter ICD (ACC / ACC2) “value awaiting confirmation”; I-Core DUAL 3–4 mA – “do not apply to ICD”.</td><td>The ACC2 / ICD Decoder Troubleshooter compares idle current with the site’s own baseline (ADDED 25 % flag).</td><td><b>Consistent</b> – no confirmed ICD nominal value; keep using the site baseline.</td></tr>
+      <tr><td>Filter</td><td>Filter reference: Mini Sigma automatic screen filter, 2–4 in., family flow ceiling 80 m³/h (352 gpm).</td><td>Quote p.10: 2 in. Mini Sigma on-line filter; design 60 gpm.</td><td><b>Consistent.</b> Use the Mini-Sigma IOM for the 2 in. model.</td></tr>
+      <tr><td>SuperNOVA manual</td><td>PPS-Nova-SuperNova-Manual-WEB_2025.pdf</td><td><a href="docs/PPS-Nova-SuperNova-Manual-WEB_2025.pdf" target="_blank">docs/ copy</a></td><td><b>Identical file</b> (same SHA-256).</td></tr>
+    </table></div>
+
+    <h3>2. Station controls &amp; instruments on file</h3>
+    <div class="wrap"><table class="st">
+      <tr><th>Item</th><th>Model / detail</th><th>Source</th></tr>
+      <tr><td>HMI (touchscreen)</td><td>Harmony ST6, HMISTM6200</td><td>Quote p.19</td></tr>
+      <tr><td>VFD</td><td>Mitsubishi FR-F800-E</td><td>Quote pp.44–49; panel model “F800E”</td></tr>
+      <tr><td>PLC</td><td>Not identified (the panel model code includes “PLC1E”)</td><td>Panel nameplates</td></tr>
+      <tr><td>Cellular router</td><td>Teltonika RUT240. QF-16.5 p.2: if the panel has a modem, demo the remote operations to the end user. Account holder unknown.</td><td>Quote pp.29–42</td></tr>
+      <tr><td>Discharge pressure transmitter</td><td>ifm PX3234, 0–200 psi, 4–20 mA (BOM item 8). A replacement must have an appropriately scaled 4–20 mA output (manual §5.1).</td><td>Quote pp.72–73</td></tr>
+      <tr><td>Flow switch</td><td>ifm SC0501, ½ in. NPT (BOM item 4)</td><td>Quote p.75</td></tr>
+      <tr><td>Pressure relief valve</td><td>Watts LF53 / LF530C, ¾ in. (BOM item 14)</td><td>Quote p.95</td></tr>
+      <tr><td>Other skid items</td><td>2 gal pressure tank; 0–15 psi differential gauge &amp; switch; two 160 psi gauges; two 2 in. lever butterfly valves; 2 in. grooved check valve; ½ in. air relief valve; 2 in. Mini Sigma filter</td><td>Quote p.10 drawing BOM (3/14/2024)</td></tr>
+      <tr><td>Enclosure</td><td>Marine-grade aluminum, 48 × 32 × 32 in., “ENC W/ INSULATION &amp; HEATER”. Option A05 Low Ambient Temperature: “Insulation and heater designed to keep the station from freezing in cold environments.” Schematic: 24 VDC radiant heater and 24 VDC enclosure fan.</td><td>Quote p.10; manual §1.1; Bixby #2 schematic</td></tr>
+      <tr><td>Panel inputs (schematic)</td><td>Discharge transmitter 4–20 mA; wet switch, high-temperature switch, high-pressure switch and flow switch/meter (12–30 VDC PNP); intake or level transmitter; remote start input 24 VAC (MV/C); pulse flow output decoder (+/−). Which are used at Branch 189 is unconfirmed.</td><td><a href="docs/Bixby-2-Panel-Schematic.pdf" target="_blank">Bixby #2 (West) schematic</a></td></tr>
+    </table></div>
+    <div class="added"><b>Heater note (ADDED):</b> the enclosure heater runs on panel power, so it is off once power is disconnected for winterizing (manual §6.2 step 1). It does not replace draining. Ask PPS what it protects while the station is in service.</div>
+
+    <h3>3. PPS stations and the Hunter ACC2</h3>
+    <ul>
+      <li><b>Remote start:</b> a SuperNOVA can be started and stopped by a 24 VAC relay signal from an irrigation controller (manual §2.3, §4.4.9; §3.3 step 4 “Connect to 24 Volt Remote start connection, if applicable”). Remote Mode ENABLED – the pump starts only on a Pump Start signal, sleeps when demand stops and stops on Pump Stop. DISABLED – Auto Mode maintains pressure. MENU → REMOTE MODE shows INPUT STATUS (ON = irrigation control signal connected). HMI status <b>REM:OFF</b> = waiting for the remote start input (§4.4.7).</li>
+      <li><b>Wiring on file:</b> the schematic has customer connections for a 24 VAC remote start input (MV/C) and a pulse flow output decoder (+/−). Whether the ACC2 P/MV output or a flow decoder is wired to either station is not confirmed.</li>
+      <li><b>External voltage:</b> if a remote start relay is fitted, voltage may be present with the panel disconnect off (manual §6.2).</li>
+      <li><b>ACC2 P/MV fault</b> (PMVFaultDetected, over 800 mA): use the <a href="#acc2">ACC2 / ICD Decoder Troubleshooter</a>. If the output is tied to the PPS stations, stop and call PPS or a qualified electrician.</li>
+      <li><b>Low-pressure faults at the same time each day</b> mean peak demand exceeds pump capacity: “If possible, stagger the demand using an irrigation scheduler” (manual §5.2) – i.e. ACC2 program start times. ADDED: agree any program change with the supervisor.</li>
+      <li><b>Portal guides:</b> <a href="https://pyroratznestor.github.io/Technician-Portal/dashboard.html?technique=pstart" target="_blank" rel="noopener noreferrer">Pump start / master valve not operating</a> · <a href="https://pyroratznestor.github.io/Technician-Portal/dashboard.html?technique=nostart" target="_blank" rel="noopener noreferrer">Motor won’t start</a> · <a href="https://pyroratznestor.github.io/Technician-Portal/dashboard.html?technique=tw" target="_blank" rel="noopener noreferrer">Two-wire / decoder problem</a> · <a href="https://pyroratznestor.github.io/Technician-Portal/dashboard.html?technique=ctrl" target="_blank" rel="noopener noreferrer">Controller vs hydraulic</a> · <a href="https://pyroratznestor.github.io/Technician-Portal/dashboard.html?technique=comm" target="_blank" rel="noopener noreferrer">Controller offline / comms</a> · <a href="https://pyroratznestor.github.io/Technician-Portal/dashboard.html?tool=decoderidle" target="_blank" rel="noopener noreferrer">Decoder idle current</a></li>
+      <li><b>Hunter Centralus</b> (portal): controllers connect by Wi-Fi, Ethernet or a 4G LTE module; the LTE module’s SIM is pre-registered and works only in Hunter controllers; ACC2 cellular modules need a facepack replacement and a data backup first. <a href="https://www.hunterirrigation.com/support/centralustm" target="_blank" rel="noopener noreferrer">Centralus support</a> · <a href="https://centralus.hunterindustries.com/" target="_blank" rel="noopener noreferrer">Centralus login</a>. Whether this ACC2 uses Centralus is unknown.</li>
+    </ul>
+
+    <h3>4. Start-up / return to service – reference points</h3>
+    <div class="warn">Not a crew procedure. PPS or the authorized technician sequences start-up using QF-16.5 and manual §3.4. This list is for planning and to make sure nothing removed during winterizing is missed.</div>
+    <div class="wrap"><table class="st">
+      <tr><th>Point</th><th>Source</th></tr>
+      <tr><td>All drain valves and ports closed; transducer, pressure switch, manifold plug, flow switch and gauges refitted; CW solenoid and Mini-Sigma tubes reconnected.</td><td>QF-16.5 p.3 (“Check that all drain valves and ports are closed”); ADDED: reverse of Sections 3–4</td></tr>
+      <tr><td>All Hand-Off-Auto switches OFF before power-up; power up with the door closed and fully latched; a phase-reversal alarm is corrected by the contracted electrician; never operate with the panel open.</td><td>QF-16.5 p.2; manual §8</td></tr>
+      <tr><td>Remove air from the pump before first start-up and any time after the station has been completely drained. With a submersible, ask PPS how this is done.</td><td>Manual §8, §3.4 step 1</td></tr>
+      <tr><td>Mini-Sigma: open the inlet valve slowly with the outlet valve closed, open the outlet valve slowly, check for leaks, perform a manual flush two times.</td><td>Mini-Sigma IOM p.20 (Initial Operation); QF-16.5 p.3 filter test</td></tr>
+      <tr><td>Discharge isolation valve about 60 % open (position 6) → AUTOMATIC START → Fill Mode fills the piping slowly (avoids surges and water hammer) → open the valve completely once the network is filled and pressurized.</td><td>Manual §3.4 steps 2–5, §4.4.8; QF-16.5 p.2 (enable fill mode, HOA to auto, fill the mainline slowly)</td></tr>
+      <tr><td>Check settings against the parameter label inside the panel; check amp draw; test manual operation (manual mode bypasses all fault protections) and overall VFD operation.</td><td>Manual §3.4 step 6, §4.3.2</td></tr>
+      <tr><td>Record start-up data: setpoint, high/low pressure faults, VFD sleep Hz and delay, wake-up deviation, HP/volts/current at design point and full run. QF-16.5 adds the pressure tank setting, HP/LP switch and PRV crack pressure.</td><td>Manual §3.4 step 7, §7; QF-16.5 pp.2–3</td></tr>
+      <tr><td>Portal start-up list agrees: fill the mainline slowly, scale the transducer to a reference gauge, HAND is test-only and can bypass safeties, capture photos and as-left settings.</td><td>Portal <a href="https://pyroratznestor.github.io/Technician-Portal/dashboard.html?tool=check" target="_blank" rel="noopener noreferrer">checklists</a> – Pump startup / commissioning</td></tr>
+      <tr><td>Site photos and a Google Earth pin go to service@gopps.us; if a modem is fitted, demo the remote operations to the end user; panel activation and demo-mode removal through PPS tech support (208-287-9361).</td><td>QF-16.5 pp.2–4</td></tr>
+      <tr><td>Software license: if the PPS invoice is unpaid 60 days after certified start-up, the control automation becomes inoperable until PPS supplies a lockout code; warranty and service may be limited. Call PPS – never record codes here.</td><td>QF-16.5 p.1</td></tr>
+      <tr><td>Warranty: Standard 1-Year Limited (12 months from placing in operation or 15 months from manufacture, whichever first) or Irrigation Industry 3 Year (36 / 40 months). Claims go directly to PPS and need prior approval. Quote p.2 lists a 3 Year Standard Warranty; the portal says to verify your exact contract terms. ADDED: keep exported run reports as winterizing records.</td><td>Manual warranty page; quote p.2; portal PPS library</td></tr>
+    </table></div>
+
+    <h3>5. Routine maintenance (manual §6 schedule)</h3>
+    <div class="wrap"><table class="st">
+      <tr><th>Component</th><th>Task (manual §6)</th><th>Interval</th><th>At Branch 189 (ADDED)</th></tr>
+      <tr><td>Pump</td><td>Drain when winterizing / seasonal shut-down</td><td>Seasonal</td><td>Skid only – this checklist</td></tr>
+      <tr><td>Motor</td><td>Lubricate (Baldor motor manual)</td><td>By operating hours</td><td>N/A – the motor is submersible, in the well</td></tr>
+      <tr><td>Control panel</td><td>Inspect wiring and components; re-torque loose connections to the torque label</td><td>6 months</td><td>Qualified electrician / PPS</td></tr>
+      <tr><td>VFD</td><td>Clean heat sinks with compressed air at 40–80 psi</td><td>6 months</td><td>Authorized VFD technician</td></tr>
+      <tr><td>Controller</td><td>Press FAULT on the HMI and check the Fault Log for new faults</td><td>Every day</td><td>View only – record faults in notes</td></tr>
+      <tr><td>Filter fans</td><td>Inspect fan filters; replace when dirty or airflow is restricted, at least once a year (remove all power to the control panel first)</td><td>2–3 months</td><td>Authorized personnel – needs panel power off</td></tr>
+      <tr><td>Piping, valves &amp; fittings</td><td>Visually inspect couplings, flanges and valves for leaks</td><td>1 year</td><td>Visual check</td></tr>
+      <tr><td>Isolation valves</td><td>Shut down the pump, then repeatedly close and open each valve; to clean out sediment, cycle them with the pump in manual mode at 20 Hz. Do not run the pump against closed isolation valves for long.</td><td>Seasonal</td><td>Manual-mode step by PPS / qualified personnel only</td></tr>
+      <tr><td>Check valve</td><td>Check for leaks; replace or rebuild as necessary</td><td>2–3 months</td><td>PPS / qualified</td></tr>
+      <tr><td>Air release valves</td><td>Inspect for sediment buildup; replace or rebuild as necessary</td><td>6 months</td><td>PPS / qualified</td></tr>
+    </table></div>
+    <ul>
+      <li><b><a href="docs/QF-16.6-Mid-Season-Check-up-Checklist-A.pdf" target="_blank">QF-16.6 mid-season form</a>:</b> applies – observe and record system status; enclosure and component filters; Amiad filter inspection (follow the Mini-Sigma IOM); readings page (voltage, motor amps, PSI setpoint, HP setpoint, HP switch, HP relief, low PSI setpoint, VFD sleep Hz, wakeup dev., full-run voltage). PPS / qualified only – pump rotation, UPS batteries (if fitted), VFD cleaning and “Upload VFD program to keypad”. N/A – motor oil, air screens, packing and grease, sumps, pony pump, SAF/TAF, low water float (unless fitted).</li>
+      <li><b>Portal mid-season pass</b> (<a href="https://pyroratznestor.github.io/Technician-Portal/dashboard.html?tool=check" target="_blank" rel="noopener noreferrer">checklists</a>): change PLC/VFD parameters only with a documented reason; capture before/after readings; verify panel thermal controls per the schematic (here a 24 VDC heater and fan – qualified personnel). Its Rain Bird and WeatherTRAK items do not apply.</li>
+      <li><b>Motor megger log</b> (portal checklists): for the submersible motor and cable – qualified electrician only. No baseline is on file; compare with the manufacturer’s minimum and earlier readings.</li>
+      <li><b>Transmitter check:</b> compare the HMI discharge pressure with the discharge gauge; a significant difference means an incorrectly scaled or failed transmitter (manual §5.1). The portal <a href="https://pyroratznestor.github.io/Technician-Portal/dashboard.html?tool=xdcr" target="_blank" rel="noopener noreferrer">Transducer scaling</a> tool flags a difference over 2 psi – a portal threshold, not a PPS value.</li>
+    </ul>
+
+    <h3>6. Winterizing – source comparison</h3>
+    <div class="wrap"><table class="st">
+      <tr><th>Step</th><th>QF-16.7</th><th>Manual §6.2 / §7</th><th>Portal</th><th>This checklist</th></tr>
+      <tr><td>Disconnect all power</td><td>—</td><td>Step 1 (remote start relay may bring in external voltage)</td><td>Verify all sources de-energized (panel pass)</td><td>Section 2 item 1</td></tr>
+      <tr><td>Clean enclosure / filters</td><td>✔</td><td>Inspect and clean the station and control panel</td><td>✔</td><td>Section 5 items 2–3</td></tr>
+      <tr><td>Close isolation valve, relieve pressure</td><td>Close, then relieve</td><td>§6.2: relieve, then close the discharge isolation valve; §7: close, then relieve</td><td>Close, then relieve</td><td>Section 2 item 4</td></tr>
+      <tr><td>Discharge valve position</td><td>HALF-OPEN</td><td>No half-open step (only “close the discharge isolation valve”)</td><td>Open or half-open per OEM</td><td class="a2warn">Section 5 item 1 – confirm with PPS</td></tr>
+      <tr><td>Drain plugs</td><td>Manifold plug only</td><td>Discharge pipe, pump casing, pressure tank</td><td>Manifolds, filter housings, low-point tubing; pump casings as applicable</td><td>Section 4 (new item; casing N/A)</td></tr>
+      <tr><td>Transducer / pressure switch</td><td>Remove, blow out, store in the panel</td><td>Remove and store sensors and switches</td><td>Out, blown out, stored in the panel</td><td>Section 4 items 1–2</td></tr>
+      <tr><td>Flow switch and gauges</td><td>—</td><td>Remove and store (§7)</td><td>—</td><td>Section 4 (new item)</td></tr>
+      <tr><td>CW solenoid, relief-valve tubes</td><td>✔</td><td>—</td><td>Trapped water in relief, CW and flush circuits</td><td>Section 4</td></tr>
+      <tr><td>Filter</td><td>SAF / TAF steps (N/A)</td><td>—</td><td>Drain filter housings</td><td>Section 3 (Mini-Sigma IOM)</td></tr>
+      <tr><td>Trapped water check</td><td>✔</td><td>✔</td><td>✔</td><td>Section 5 item 4</td></tr>
+      <tr><td>Label</td><td>WINTERIZED, date, DO NOT OPERATE – near the disconnect</td><td>“WINTERIZED: DO NOT OPERATE; DATE OF WINTERIZATION”</td><td>✔</td><td>Section 6 item 1</td></tr>
+      <tr><td>Return-trip notes</td><td>✔</td><td>—</td><td>✔</td><td>Section 7 and sign-off</td></tr>
+    </table></div>
+    <div class="na">Manual §6.2: “Precision Pumping Systems does not cover parts damaged by improper winterization.” §8: the manufacturer is not responsible for freezing damage due to improper winterization.</div>
+
+    <h3>7. Controller &amp; drive settings (read-only)</h3>
+    <ul>
+      <li><b>HMI menus</b> (manual §4.1): MAIN – stop the pump, diagnose/reset faults, system status, pressure, flow, motor Hz and amps. MENU – PSI setpoint, sleep mode, remote mode, line fill, load/save, fault settings, calibration. FAULT LOG and TREND LOG. Settings are changed only by qualified personnel (§4.4).</li>
+      <li><b>Parameter label:</b> each system ships with site-specific factory-calibrated settings on a label inside the control panel (§3.4). Photograph it whenever qualified personnel have the panel open.</li>
+      <li><b>Backup:</b> MENU → LOAD/SAVE – BACKUP SYSTEM CONFIGURATION saves the current settings; LOAD THE BACKUP restores them; LOAD THE DEFAULT FACTORY SYSTEM CONFIGURATION loads factory defaults. Data goes to a USB drive inside the panel (§4.4.10). ADDED: factory defaults may not match the site label – loading them is a PPS decision.</li>
+      <li><b>Logs:</b> Trend Log – discharge pressure, intake pressure (optional transmitter), flow rate (if a flow sensor is fitted), motor amps, torque and frequency (§4.5). Fault Log – each fault with date/time, diagnosis and reset (§4.6). Fault and trend data are stored on the USB drive inside the panel (§4.5.2).</li>
+      <li><b>Drive:</b> the setpoint and sleep are set on the PPS HMI (§4.4.1, §4.4.5). QF-16.6 lists “Upload VFD program to keypad” – authorized VFD technician. The portal F800-E reference (part 1) is for authorized VFD technicians; no drive parameters are copied here.</li>
+    </ul>
+
+    <h3>8. Symptom → where to look</h3>
+    <div class="wrap"><table class="st">
+      <tr><th>HMI status / symptom</th><th>SuperNOVA manual</th><th>Portal guide</th></tr>
+      <tr><td>REM:OFF, or the pump does not start when the ACC2 runs</td><td>§4.4.7, §4.4.9, §2.3</td><td><a href="https://pyroratznestor.github.io/Technician-Portal/dashboard.html?technique=pstart" target="_blank" rel="noopener noreferrer">Pump start</a>, <a href="https://pyroratznestor.github.io/Technician-Portal/dashboard.html?technique=nostart" target="_blank" rel="noopener noreferrer">Motor won’t start</a>; <a href="#acc2">ACC2 troubleshooter</a> (P/MV fault)</td></tr>
+      <tr><td>HALTED (system fault) or FAULT (VFD faulted)</td><td>§4.4.7, §4.6, §5</td><td><a href="https://pyroratznestor.github.io/Technician-Portal/dashboard.html?technique=sfault" target="_blank" rel="noopener noreferrer">Station safety fault</a></td></tr>
+      <tr><td>VFD / pump trip</td><td>§5.7</td><td><a href="https://pyroratznestor.github.io/Technician-Portal/dashboard.html?technique=trip" target="_blank" rel="noopener noreferrer">VFD / motor trip</a></td></tr>
+      <tr><td>High pressure</td><td>§5.1</td><td><a href="https://pyroratznestor.github.io/Technician-Portal/dashboard.html?technique=hunt" target="_blank" rel="noopener noreferrer">Pressure hunting</a>, <a href="https://pyroratznestor.github.io/Technician-Portal/dashboard.html?tool=xdcr" target="_blank" rel="noopener noreferrer">Transducer scaling</a></td></tr>
+      <tr><td>Low pressure</td><td>§5.2</td><td><a href="https://pyroratznestor.github.io/Technician-Portal/dashboard.html?technique=hunt" target="_blank" rel="noopener noreferrer">Pressure hunting</a></td></tr>
+      <tr><td>High / low flow</td><td>§5.3, §5.4 (the shaft-view rotation check does not apply to a submersible)</td><td><a href="https://pyroratznestor.github.io/Technician-Portal/dashboard.html?technique=fa" target="_blank" rel="noopener noreferrer">High / low flow alarm</a>, <a href="https://pyroratznestor.github.io/Technician-Portal/dashboard.html?technique=flow" target="_blank" rel="noopener noreferrer">Flow reading disagrees</a></td></tr>
+      <tr><td>Prime loss (dry run) / underload</td><td>§5.6, §5.10</td><td><a href="https://pyroratznestor.github.io/Technician-Portal/dashboard.html?technique=pt_sub" target="_blank" rel="noopener noreferrer">Submersible pump</a></td></tr>
+      <tr><td>Pump high temperature (restricted flow)</td><td>§5.5</td><td><a href="https://pyroratznestor.github.io/Technician-Portal/dashboard.html?technique=pt_sub" target="_blank" rel="noopener noreferrer">Submersible pump</a></td></tr>
+      <tr><td>Voltage fault</td><td>§5.8</td><td><a href="https://pyroratznestor.github.io/Technician-Portal/dashboard.html?technique=trip" target="_blank" rel="noopener noreferrer">VFD / motor trip</a>, <a href="https://pyroratznestor.github.io/Technician-Portal/dashboard.html?tool=imb" target="_blank" rel="noopener noreferrer">Voltage / current imbalance</a></td></tr>
+      <tr><td>Overload (demand vs the 60 gpm @ 80 psi design)</td><td>§5.9</td><td><a href="https://pyroratznestor.github.io/Technician-Portal/dashboard.html?technique=pt_sub" target="_blank" rel="noopener noreferrer">Submersible pump</a>, <a href="https://pyroratznestor.github.io/Technician-Portal/dashboard.html?tool=imb" target="_blank" rel="noopener noreferrer">Voltage / current imbalance</a></td></tr>
+      <tr><td>Communication fault</td><td>§5.11 – call PPS (menu steps N/A)</td><td>—</td></tr>
+      <tr><td>ACC2 offline</td><td>—</td><td><a href="https://pyroratznestor.github.io/Technician-Portal/dashboard.html?technique=comm" target="_blank" rel="noopener noreferrer">Controller offline / comms</a></td></tr>
+      <tr><td>Zones or decoders not responding</td><td>—</td><td><a href="https://pyroratznestor.github.io/Technician-Portal/dashboard.html?technique=tw" target="_blank" rel="noopener noreferrer">Two-wire / decoder problem</a>, <a href="https://pyroratznestor.github.io/Technician-Portal/dashboard.html?technique=ctrl" target="_blank" rel="noopener noreferrer">Controller vs hydraulic</a>; <a href="#acc2">ACC2 troubleshooter</a></td></tr>
+      <tr><td>Not sure where to start</td><td>§5</td><td><a href="https://pyroratznestor.github.io/Technician-Portal/dashboard.html?technique=triage" target="_blank" rel="noopener noreferrer">Start with the symptom</a></td></tr>
+    </table></div>
+    <p class="src">The portal’s “Pump won’t build pressure”, cavitation and seal/vibration guides assume a pump you can reach – use the submersible guide for the well pump. Portal guides are troubleshooting aids, not authorization to open the panel or change settings.</p>
+
+    <h3>9. Contacts &amp; links</h3>
+    <ul>
+      <li><b>PPS:</b> 208-323-5300 (manual §4.4; quote p.2 lists free remote technical support for the life of the system and 24/7 personal service). Tech support: 208-287-9361 · service@gopps.us (QF-16.5 p.2). South Carolina office (839) 895-5350; sales@gopps.us (portal PPS library).</li>
+      <li><b>PPS web:</b> <a href="https://gopps.com/product-manuals/" target="_blank" rel="noopener noreferrer">product manuals</a> · <a href="https://gopps.com/resources/" target="_blank" rel="noopener noreferrer">resources</a> · <a href="https://gopps.com/start-up-request-warranty-registration/" target="_blank" rel="noopener noreferrer">start-up request / warranty registration</a> · <a href="https://gopps.com/pps-warranty-information/" target="_blank" rel="noopener noreferrer">warranty information</a> · <a href="https://gopps.com/wp-content/uploads/2025/07/PPS-Master-OM-WEB_2025.pdf" target="_blank" rel="noopener noreferrer">Master O&amp;M (2025, not reviewed here)</a></li>
+      <li><b>Technician Portal:</b> <a href="https://pyroratznestor.github.io/Technician-Portal/dashboard.html?tool=lib" target="_blank" rel="noopener noreferrer">Manufacturers library</a> · <a href="https://pyroratznestor.github.io/Technician-Portal/dashboard.html?tool=check" target="_blank" rel="noopener noreferrer">checklists</a> · <a href="https://pyroratznestor.github.io/Technician-Portal/dashboard.html?tool=ppscommissioning" target="_blank" rel="noopener noreferrer">PPS commissioning record</a> · <a href="https://pyroratznestor.github.io/Technician-Portal/PPS-ControlPanels-WEB.pdf" target="_blank" rel="noopener noreferrer">PPS Control Panels brochure</a> (describes a Preventative Maintenance Plus Program and SCADA remote monitoring – ask PPS whether either station is enrolled; QF-16.6 has a “Maintenance Program: Y/N” field).</li>
+    </ul>
+    <p class="src">Cross-checked against Technician Portal commit a0d5242 (1 Dec 2026) and the Branch 189 copies of QF-16.5 Rev B, QF-16.6 Rev A, QF-16.7 Rev A, the SuperNOVA manual (2025 web edition), quote #22733, the Bixby #2 panel schematic and the Mini-Sigma IOM.</p>
   </div></div>
   <div class="card"><h2>Branch 189 Site Map &amp; Assets <span>Atlas GIS layers</span></h2><div class="info">
     <div class="added"><b>Reference only:</b> the East/West stations feed the mainline at the center header (black circles). Controller: <b>Hunter ACC2 decoder controller</b> beside the East station – each zone valve is run by a <b>Hunter ICD decoder</b> on the 2-wire path. Use this map for the wet-check walk and to find valves and couplers. Hover or long-press a marker for its zone/size. Atlas points are not marked confirmed in the field – check on site.</div>
@@ -290,6 +434,11 @@ tr.a2bad td,td.a2bad{background:#fee2e2}tr.a2warn td,td.a2warn{background:#fef3c
       <li>Which of the 46 coupler points are quick couplers vs. hose bibs; mainline size/material; lateral lines; estimated GPM per zone.</li>
       <li>Decoder model and address for each zone, which ACC2 output module / 2-wire path it is on, and where the decoder ground points are – record in the <b>ACC2 / ICD Decoder Troubleshooter</b> register.</li>
       <li>Field-confirm the valve and coupler points in Atlas (their “Confirmed” field is blank).</li>
+      <li>PPS ↔ ACC2 link: Remote Mode ENABLED/DISABLED and INPUT STATUS on each HMI (MENU → REMOTE MODE – view only, or ask PPS), and whether the ACC2 P/MV output or a flow decoder is wired to the panel remote-start (MV/C) or pulse-flow terminals.</li>
+      <li>Per-station settings from the panel parameter label / QF-16.5 record: PSI setpoint, high/low pressure faults, sleep mode and values, wake-up deviation, HP switch, PRV crack pressure, pressure-tank setting, volts and amps.</li>
+      <li>Instruments actually fitted (intake/level transmitter, wet switch, high-temperature switch, flow switch or meter), PLC model and drive firmware.</li>
+      <li>Skid drain points and where plugs are kept; whether the flow switch and gauges can be removed without disturbing wiring; which 2 in. valve is the discharge isolation valve.</li>
+      <li>Warranty type, start date and registration; whether a USB settings backup exists; RUT240 and Centralus account holders; PPS maintenance-program enrollment.</li>
     </ul>
   </div></div>
   <div class="card"><h2>Bixby, OK · 74008 — Cold-Weather Planning</h2><div class="info">
@@ -306,6 +455,14 @@ tr.a2bad td,td.a2bad{background:#fee2e2}tr.a2warn td,td.a2warn{background:#fef3c
         <li>Check sumps for sediment accumulation (QF-16.7; below-ground work is excluded)</li>
         <li>Amiad SAF and Amiad TAF steps (site uses a Mini-Sigma – use Section 3 instead)</li>
         <li>VFD, PLC, breakers, fuses, overloads, rotation, amp draw (qualified electrical / PPS technician only)</li>
+      </ul></div>
+    <div class="na">SuperNOVA manual items that do not fit these submersible stations – ask PPS before acting on them:
+      <ul style="margin:6px 0 0;padding-left:18px">
+        <li>Pump-casing drain plug (§6.2 / §7) and motor greasing (§6) – no pump casing or motor on the skid</li>
+        <li>Shaft-view motor rotation check (§5.4) and primer-pump checks (§5.6, §5.14)</li>
+        <li>§5.11 VFD protocol menu steps (1611 / 9802 – ABB menu codes, not the Mitsubishi drive)</li>
+        <li>“Prime Assure” suction-leak monitoring (mentioned in the Technician Portal; not in the Branch 189 documents)</li>
+        <li>Air removal before start-up (§3.4 step 1, §8) still applies – ask PPS how it is done on these skids</li>
       </ul></div>
   </div></div>
   <div class="card"><h2>Tools / Equipment Required <span id="toolsCt"></span></h2><ul class="tools" id="toolList"></ul></div>
@@ -459,7 +616,9 @@ draw();
     <a href="docs/PPS-SuperNOVA-SalesSheet-WEB.pdf" target="_blank">PPS SuperNOVA sales sheet</a> ·
     <a href="docs/PPS-Quote-22733-Bixby.pdf" target="_blank">PPS quote #22733</a> ·
     <a href="docs/Bixby-2-Panel-Schematic.pdf" target="_blank">Bixby #2 panel schematic</a> ·
-    Atlas GIS layers (<code>docs/gis/</code>)</p>
+    Atlas GIS layers (<code>docs/gis/</code>) ·
+    <a href="https://pyroratznestor.github.io/Technician-Portal/" target="_blank" rel="noopener noreferrer">Technician Portal</a> ·
+    <a href="https://gopps.com/start-up-request-warranty-registration/" target="_blank" rel="noopener noreferrer">PPS start-up / warranty registration</a></p>
 </main>
 <script>
 const TOOLS=["Sigma multi-tool (Amiad 760109-000472 – supplied with filter)","Phillips screwdriver","Two 13 mm (1/2 in.) wrenches","Compressed air / blower (to blow water out of transducer and switch)","Tape / marker to label command tubes before disconnecting","“WINTERIZED – DO NOT OPERATE” label and marker","Bucket, rags, brush (cleaning filters/enclosure) – ADDED"];
@@ -467,16 +626,16 @@ const STATIONS=["East","West"];
 const S=[
 {id:"pre",title:"0. Pre-Check",items:[
  {t:"ADDED: Check forecast and confirm with supervisor that the skids are to be winterized (or which station is being worked)."},
- {t:"ADDED: Observe current system status (pressure, alarms, filter status) and record in notes before shutdown.",st:1},
+ {t:"ADDED: Observe current system status (pressure, alarms, filter status) and record in notes before shutdown.",st:1,n:"Same as the first QF-16.6 item. Press FAULT on the HMI to view the Fault Log and note any active or new faults – view only (manual §4.6 / §6)."},
  {t:"ADDED: Gather tools above; confirm the Sigma multi-tool is on hand for each station."}]},
 {id:"flush",title:"1. Mini-Sigma Final Flush (system still powered)",desc:"The Mini-Sigma needs water pressure to flush. Do this BEFORE isolating the skid.",items:[
  {t:"Check that the filter OUTLET isolating valve is closed, then perform two manual flushes so the screen is clean for the shutoff period.",st:1,s:"Mini-Sigma IOM p.21, step 1"},
  {t:"During the flush, check the exhaust (flush) valve opens and closes normally and look for leaks on the filter housing and valves.",st:1,s:"Mini-Sigma IOM p.21 – general inspection"}]},
 {id:"iso",title:"2. Shut Down, Isolate & Relieve Pressure",items:[
- {t:"ADDED: Have authorized personnel stop the station and follow site power lockout procedures so the submersible pumps cannot start during winterization.",st:1},
+ {t:"Have authorized personnel stop the station and disconnect all power to the equipment, following site lockout procedures, so the submersible pumps cannot start during winterization.",st:1,s:"PPS SuperNOVA manual §6.2 step 1 / §7 (disconnect all power to the equipment)",n:"If a remote start relay is fitted, external voltage may be present with the disconnect off (manual §6.2)."},
  {t:"Close the filter isolation valves (inlet and outlet).",st:1,s:"Mini-Sigma IOM p.21, step 2"},
  {t:"Initiate one more manual flush to release pressure inside the filter.",st:1,s:"Mini-Sigma IOM p.21, step 3"},
- {t:"Close the pump station isolation valve and relieve pressure on the skid.",st:1,s:"QF-16.7"}]},
+ {t:"Close the pump station isolation valve and relieve pressure on the skid.",st:1,s:"QF-16.7; PPS SuperNOVA manual §6.2 step 3 / §7 (close the discharge isolation valve, relieve system pressure)"}]},
 {id:"sigma",title:"3. Drain Mini-Sigma Filter",desc:"Filter, cylinder and command tubes must be drained before frost (Mini-Sigma IOM p.21). Steps 5–8 detail on IOM p.40–42; body clamp on p.24–25.",items:[
  {t:"If the filter has a 3/4 in. body drain valve (angle models only), open it.",st:1,s:"Mini-Sigma IOM p.21, step 4"},
  {t:"Disconnect the 2 tubes that supply water to the filter piston.",st:1,s:"Mini-Sigma IOM p.21, step 5"},
@@ -485,27 +644,29 @@ const S=[
  {t:"Re-assemble the piston, making sure the sealing mechanism is in place inside the cylinder (see IOM or piston label).",st:1,s:"Mini-Sigma IOM p.21, step 8"},
  {t:"Mark the tubes linked to the ADI-P controller, then disconnect them from the controller for the winter.",st:1,s:"Mini-Sigma IOM p.21, step 9"},
  {t:"Remove the green clamp near the piston, take off the lid and drain the filter body. Re-assemble and tighten the clamp.",st:1,s:"Mini-Sigma IOM p.21, step 10"}]},
-{id:"inst",title:"4. Drain Skid Instruments, CW Valve & Relief Valve",items:[
+{id:"inst",title:"4. Drain Skid Instruments, Piping, CW Valve & Relief Valve",items:[
  {t:"Remove pressure transducer, blow water out, and leave transducer in the electrical panel.",st:1,s:"QF-16.7",n:"Opening the panel – qualified/authorized personnel only, per site lockout procedure."},
  {t:"Remove pressure switch, blow water out, and leave switch in the electrical panel.",st:1,s:"QF-16.7"},
  {t:"Remove plug from manifold and leave it in the electrical panel.",st:1,s:"QF-16.7"},
  {t:"Unscrew solenoid from the CW valve.",st:1,s:"QF-16.7"},
  {t:"Examine and test the self-cleaning CW screen feed valves and lines.",st:1,s:"QF-16.7"},
- {t:"Remove the lowest ends of the tubes on the pressure relief valve.",st:1,s:"QF-16.7"}]},
+ {t:"Remove the lowest ends of the tubes on the pressure relief valve.",st:1,s:"QF-16.7"},
+ {t:"Remove the drain plugs (or open the drain valves, where fitted) on the discharge pipe and pressure tank so the skid piping drains.",st:1,s:"PPS SuperNOVA manual §6.2 step 3 / §7 Winterization Checklist",n:"Pump-casing drain is N/A (submersible – no pump casing on the skid). Quote #22733 p.10 shows a 3/4 in. drain on the skid (design reference, not as-built) – confirm drain points on each skid. Record where plugs are kept; all drains must be closed again before power-up (QF-16.5 p.3)."},
+ {t:"Remove and store the flow switch and pressure gauges (including the filter differential-pressure gauge/switch) so no water is left in them.",st:1,s:"PPS SuperNOVA manual §6.2 step 4 / §7 Winterization Checklist",n:"Not on QF-16.7. Switches wired to the panel (flow switch – ifm SC0501, quote p.75; differential-pressure switch – quote p.10 item 5) are for qualified/authorized personnel only. If one cannot be removed without disturbing wiring, leave it, note it and ask PPS. Record where items are stored."}]},
 {id:"valves",title:"5. Skid Valves, Filters & Enclosure",items:[
- {t:"Set pump discharge valves on the skid to the HALF-OPEN position.",st:1,s:"QF-16.7"},
+ {t:"Set pump discharge valves on the skid to the HALF-OPEN position.",st:1,s:"QF-16.7",n:"Confirm with PPS which 2 in. valve this means and its winter position – the SuperNOVA manual (§6.2 / §7) says close the discharge isolation valve and has no half-open step; the Technician Portal says open or half-open per OEM. Record which valve was set and how."},
  {t:"Inspect and clean component filters.",st:1,s:"QF-16.7"},
  {t:"Inspect and clean enclosures (interior and exterior).",st:1,s:"QF-16.7"},
  {t:"Visually inspect the skid for any trapped water (low points, gauges, tubing).",st:1,s:"QF-16.7"}]},
 {id:"final",title:"6. Tag Out & Final Verification",items:[
  {t:"Leave winterizing label near the disconnect: “WINTERIZED”, today’s date, and “DO NOT OPERATE”.",st:1,s:"QF-16.7"},
- {t:"ADDED: Transducer, pressure switch and manifold plug stored in the panel; CW solenoid and Mini-Sigma ADI-P tubes disconnected and labeled.",st:1},
- {t:"ADDED: Isolation valves closed; discharge valves half-open; filter drained and clamp tight; enclosure closed/latched.",st:1},
+ {t:"ADDED: Transducer, pressure switch and manifold plug stored in the panel; CW solenoid and Mini-Sigma ADI-P tubes disconnected and labeled; drain plugs out (or drains open); flow switch and gauges removed and stored, or noted if left in place.",st:1},
+ {t:"ADDED: Isolation valves closed; discharge valves half-open (unless PPS directs otherwise); filter drained and clamp tight; enclosure closed/latched.",st:1},
  {t:"ADDED: Record date and forecast low in Job Info and note any return-trip items below."}]},
 {id:"record",title:"7. Run Record & Next Freeze Review – ADDED",items:[
  {t:"ADDED: Record unresolved issues and whether a return trip is required; complete sign-off."},
  {t:"ADDED: Export this run or print/save it as PDF before starting a new run."},
- {t:"ADDED: If either station is later returned to service, have the authorized technician follow PPS start-up instructions, then start a fresh re-drain run when cold-weather protection is needed."}]}
+ {t:"ADDED: If either station is later returned to service, have the authorized technician follow PPS start-up instructions, then start a fresh re-drain run when cold-weather protection is needed.",n:"Start-up reference points (QF-16.5, manual §3.4 and §8, Mini-Sigma IOM p.20) are in the Technician Portal Cross-Check card, part 4. All drains must be closed and removed instruments refitted before power-up."}]}
 ];
 const EXTRA=["record"];
 const KEY="b189_cold_v2";
@@ -576,6 +737,7 @@ document.addEventListener("input",e=>{if(e.target.dataset.note){st["n_"+e.target
 document.addEventListener("click",e=>{const b=e.target.closest("[data-nb]");if(b)b.closest(".step").classList.toggle("shownote")});
 $("#expand").onclick=()=>document.querySelectorAll("#sections .card").forEach(c=>c.classList.remove("collapsed"));
 $("#collapse").onclick=()=>document.querySelectorAll("#sections .card").forEach(c=>c.classList.add("collapsed"));
+$("#tpx>h2").onclick=()=>$("#tpx").classList.toggle("collapsed");
 $("#print").onclick=()=>print();
 $("#export").onclick=()=>{
  const liveFields=[...document.querySelectorAll("input,select,textarea")];
